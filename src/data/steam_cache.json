@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T15:22:45.521Z",
+  "timestamp": "2026-11-29T15:25:53.268Z",
   "data": {
     "Lírio": [
       {
@@ -2178,15 +2178,15 @@
       {
         "appid": 582010,
         "name": "Monster Hunter: World",
-        "playtime_2weeks": 210,
-        "playtime_forever": 12501,
+        "playtime_2weeks": 283,
+        "playtime_forever": 12574,
         "img_icon_url": "6ec147f2d423f435e15eb79b3d82f771913de634",
         "has_community_visible_stats": true,
-        "playtime_windows_forever": 11578,
+        "playtime_windows_forever": 11651,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 923,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1795877566,
+        "rtime_last_played": 1795882078,
         "playtime_disconnected": 93
       },
       {
@@ -2208,7 +2208,6 @@
       {
         "appid": 588650,
         "name": "Dead Cells",
-        "playtime_2weeks": 32,
         "playtime_forever": 8594,
         "img_icon_url": "a431361e5dae5fd6ac2433064b62b2a37abc38f1",
         "has_community_visible_stats": true,
@@ -2669,7 +2668,7 @@
       {
         "appid": 761890,
         "name": "Albion Online",
-        "playtime_2weeks": 148,
+        "playtime_2weeks": 44,
         "playtime_forever": 71641,
         "img_icon_url": "c58d1e42e59a9c6cc57c8da69d944b37ba45a0e2",
         "has_community_visible_stats": true,
@@ -3240,14 +3239,15 @@
       {
         "appid": 1172380,
         "name": "STAR WARS Jedi: Fallen Order™ ",
-        "playtime_forever": 391,
+        "playtime_2weeks": 54,
+        "playtime_forever": 446,
         "img_icon_url": "0ea1d285a8ee6fbeef0e8f7f3b2d7fa4cbcb423b",
         "has_community_visible_stats": true,
-        "playtime_windows_forever": 391,
+        "playtime_windows_forever": 446,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 0,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1764863593,
+        "rtime_last_played": 1795962153,
         "playtime_disconnected": 0
       },
       {
@@ -3941,15 +3941,15 @@
       {
         "appid": 1812620,
         "name": "DSX",
-        "playtime_2weeks": 2086,
-        "playtime_forever": 18902,
+        "playtime_2weeks": 3499,
+        "playtime_forever": 20355,
         "img_icon_url": "a4960d1d3f5edd6963a7a34df26732626ac504cc",
         "has_community_visible_stats": true,
-        "playtime_windows_forever": 18899,
+        "playtime_windows_forever": 20352,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 2,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1795877339,
+        "rtime_last_played": 1795964656,
         "playtime_disconnected": 0
       },
       {
@@ -6600,8 +6600,8 @@
       {
         "appid": 892970,
         "name": "Valheim",
-        "playtime_2weeks": 958,
-        "playtime_forever": 20745,
+        "playtime_2weeks": 1216,
+        "playtime_forever": 21003,
         "img_icon_url": "2f64c9a826e2c6cf3253fea4834c2e612db09143",
         "has_community_visible_stats": true
       },
@@ -8854,8 +8854,8 @@
         44,
         62
       ],
-      "price": "R$ 10,79",
-      "priceUSD": 1079
+      "price": "R$ 53,99",
+      "priceUSD": 5399
     },
     "238460": {
       "name": "BattleBlock Theater",
@@ -9702,8 +9702,8 @@
         18,
         62
       ],
-      "price": "R$ 11,87",
-      "priceUSD": 1187
+      "price": "R$ 47,49",
+      "priceUSD": 4749
     },
     "286690": {
       "name": "Metro 2033 Redux",
@@ -12221,7 +12221,7 @@
     "582010": {
       "name": "Monster Hunter: World",
       "appid": 582010,
-      "totalHours": 980.2666666666668,
+      "totalHours": 981.4833333333335,
       "owners": [
         "Lírio",
         "Dudu",
@@ -12298,8 +12298,8 @@
         35,
         18
       ],
-      "price": "R$ 5,23",
-      "priceUSD": 523
+      "price": "R$ 17,46",
+      "priceUSD": 1746
     },
     "585420": {
       "name": "Trailmakers",
@@ -13761,7 +13761,7 @@
     "892970": {
       "name": "Valheim",
       "appid": 892970,
-      "totalHours": 346.6166666666667,
+      "totalHours": 350.9166666666667,
       "owners": [
         "Lírio",
         "Nino"
@@ -14655,7 +14655,7 @@
     "1172380": {
       "name": "STAR WARS Jedi: Fallen Order™ ",
       "appid": 1172380,
-      "totalHours": 6.516666666666667,
+      "totalHours": 7.433333333333334,
       "owners": [
         "Lírio"
       ],
@@ -15003,26 +15003,7 @@
         "Bambo"
       ],
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1233410/capsule_sm_120.jpg",
-      "categories": [
-        2,
-        1,
-        49,
-        36,
-        22,
-        13,
-        30,
-        64,
-        67,
-        66,
-        68,
-        78,
-        69,
-        23,
-        15,
-        25,
-        17,
-        62
-      ],
+      "categories": [],
       "price": null,
       "priceUSD": 0
     },
@@ -16246,7 +16227,7 @@
     "1812620": {
       "name": "DSX",
       "appid": 1812620,
-      "totalHours": 315.03333333333336,
+      "totalHours": 339.25,
       "owners": [
         "Lírio"
       ],
@@ -18322,28 +18303,25 @@
     }
   },
   "players": {
-    "Nino": {
-      "steamid": "76561198394798327",
+    "Lírio": {
+      "steamid": "76561198158302059",
       "communityvisibilitystate": 3,
       "profilestate": 1,
-      "personaname": "Nino",
+      "personaname": "guitarhero",
       "commentpermission": 1,
-      "profileurl": "https://steamcommunity.com/profiles/76561198394798327/",
-      "avatar": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_full.jpg",
-      "avatarhash": "234b8ccbb1d4c5e910628a4593f6d5cf491b9efc",
-      "lastlogoff": 1795839825,
+      "profileurl": "https://steamcommunity.com/id/jitayingxiong/",
+      "avatar": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_full.jpg",
+      "avatarhash": "ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7",
+      "lastlogoff": 1795836789,
       "personastate": 1,
-      "realname": "Carlos Henrique Moreira",
-      "primaryclanid": "103582791429521408",
-      "timecreated": 1496527778,
+      "primaryclanid": "103582791461380450",
+      "timecreated": 1413045173,
       "personastateflags": 0,
-      "gameextrainfo": "Valheim",
-      "gameid": "892970",
-      "loccountrycode": "BR",
-      "locstatecode": "15",
-      "loccityid": 7726
+      "gameextrainfo": "DSX",
+      "gameid": "1812620",
+      "loccountrycode": "TW"
     },
     "Carrot": {
       "steamid": "76561199001083134",
@@ -18363,25 +18341,22 @@
       "personastateflags": 0,
       "loccountrycode": "BR"
     },
-    "Lírio": {
-      "steamid": "76561198158302059",
+    "Bambo": {
+      "steamid": "76561199148095723",
       "communityvisibilitystate": 3,
       "profilestate": 1,
-      "personaname": "guitarhero",
-      "commentpermission": 1,
-      "profileurl": "https://steamcommunity.com/id/jitayingxiong/",
-      "avatar": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_full.jpg",
-      "avatarhash": "ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7",
-      "lastlogoff": 1795836789,
-      "personastate": 1,
-      "primaryclanid": "103582791461380450",
-      "timecreated": 1413045173,
-      "personastateflags": 0,
-      "gameextrainfo": "Monster Hunter: World",
-      "gameid": "582010",
-      "loccountrycode": "TW"
+      "personaname": "Bambohdh",
+      "commentpermission": 2,
+      "profileurl": "https://steamcommunity.com/profiles/76561199148095723/",
+      "avatar": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4_full.jpg",
+      "avatarhash": "268893744c7dbf2313351603412cb029e279c0d4",
+      "lastlogoff": 1795236304,
+      "personastate": 0,
+      "primaryclanid": "103582791429521408",
+      "timecreated": 1614905012,
+      "personastateflags": 0
     },
     "Kiri": {
       "steamid": "76561199011715965",
@@ -18396,6 +18371,29 @@
       "lastlogoff": 1794725035,
       "personastate": 0,
       "personastateflags": 0
+    },
+    "Nino": {
+      "steamid": "76561198394798327",
+      "communityvisibilitystate": 3,
+      "profilestate": 1,
+      "personaname": "Nino",
+      "commentpermission": 1,
+      "profileurl": "https://steamcommunity.com/profiles/76561198394798327/",
+      "avatar": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_full.jpg",
+      "avatarhash": "234b8ccbb1d4c5e910628a4593f6d5cf491b9efc",
+      "lastlogoff": 1795924637,
+      "personastate": 1,
+      "realname": "Carlos Henrique Moreira",
+      "primaryclanid": "103582791429521408",
+      "timecreated": 1496527778,
+      "personastateflags": 0,
+      "gameextrainfo": "Valheim",
+      "gameid": "892970",
+      "loccountrycode": "BR",
+      "locstatecode": "15",
+      "loccityid": 7726
     },
     "Dudu": {
       "steamid": "76561198833523657",
@@ -18416,23 +18414,6 @@
       "personastateflags": 0,
       "loccountrycode": "BR",
       "locstatecode": "27"
-    },
-    "Bambo": {
-      "steamid": "76561199148095723",
-      "communityvisibilitystate": 3,
-      "profilestate": 1,
-      "personaname": "Bambohdh",
-      "commentpermission": 2,
-      "profileurl": "https://steamcommunity.com/profiles/76561199148095723/",
-      "avatar": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4_full.jpg",
-      "avatarhash": "268893744c7dbf2313351603412cb029e279c0d4",
-      "lastlogoff": 1795236304,
-      "personastate": 0,
-      "primaryclanid": "103582791429521408",
-      "timecreated": 1614905012,
-      "personastateflags": 0
     }
   }
 }
