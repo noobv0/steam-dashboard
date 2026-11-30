@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T15:25:53.268Z",
+  "timestamp": "2026-11-30T18:49:30.408Z",
   "data": {
     "Lírio": [
       {
@@ -507,15 +507,15 @@
       {
         "appid": 230410,
         "name": "Warframe",
-        "playtime_2weeks": 947,
-        "playtime_forever": 131818,
+        "playtime_2weeks": 1018,
+        "playtime_forever": 131890,
         "img_icon_url": "22064646470f4c53388ba87774c7ac10f0a91ffa",
         "has_community_visible_stats": true,
-        "playtime_windows_forever": 122960,
+        "playtime_windows_forever": 123032,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 3884,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1795661318,
+        "rtime_last_played": 1795983220,
         "content_descriptorids": [
           2,
           5
@@ -3941,15 +3941,15 @@
       {
         "appid": 1812620,
         "name": "DSX",
-        "playtime_2weeks": 3499,
-        "playtime_forever": 20355,
+        "playtime_2weeks": 3413,
+        "playtime_forever": 20386,
         "img_icon_url": "a4960d1d3f5edd6963a7a34df26732626ac504cc",
         "has_community_visible_stats": true,
-        "playtime_windows_forever": 20352,
+        "playtime_windows_forever": 20384,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 2,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1795964656,
+        "rtime_last_played": 1795966558,
         "playtime_disconnected": 0
       },
       {
@@ -4905,8 +4905,8 @@
       {
         "appid": 227300,
         "name": "Euro Truck Simulator 2",
-        "playtime_2weeks": 115,
-        "playtime_forever": 761,
+        "playtime_2weeks": 452,
+        "playtime_forever": 1098,
         "img_icon_url": "adc18a4fc9adc0330144b76d61cbda68bb2394a0",
         "has_community_visible_stats": true
       },
@@ -6600,8 +6600,8 @@
       {
         "appid": 892970,
         "name": "Valheim",
-        "playtime_2weeks": 1216,
-        "playtime_forever": 21003,
+        "playtime_2weeks": 1591,
+        "playtime_forever": 21377,
         "img_icon_url": "2f64c9a826e2c6cf3253fea4834c2e612db09143",
         "has_community_visible_stats": true
       },
@@ -6844,7 +6844,7 @@
       {
         "appid": 2141910,
         "name": "Magic: The Gathering Arena",
-        "playtime_2weeks": 40,
+        "playtime_2weeks": 30,
         "playtime_forever": 40,
         "img_icon_url": "7d47257d34e74c04121cbdffd23af8eaa2914a85"
       },
@@ -7982,8 +7982,8 @@
         44,
         62
       ],
-      "price": "R$ 8,99",
-      "priceUSD": 899
+      "price": "R$ 35,99",
+      "priceUSD": 3599
     },
     "43160": {
       "name": "Metro: Last Light Complete Edition",
@@ -8509,8 +8509,8 @@
         2,
         62
       ],
-      "price": "R$ 1,79",
-      "priceUSD": 179
+      "price": "R$ 11,99",
+      "priceUSD": 1199
     },
     "220240": {
       "name": "Far Cry® 3",
@@ -8620,7 +8620,7 @@
     "227300": {
       "name": "Euro Truck Simulator 2",
       "appid": 227300,
-      "totalHours": 12.683333333333334,
+      "totalHours": 18.3,
       "owners": [
         "Dudu"
       ],
@@ -8668,7 +8668,7 @@
     "230410": {
       "name": "Warframe",
       "appid": 230410,
-      "totalHours": 2517.0166666666664,
+      "totalHours": 2518.2166666666662,
       "owners": [
         "Lírio",
         "Dudu",
@@ -9551,8 +9551,8 @@
         44,
         62
       ],
-      "price": "R$ 9,39",
-      "priceUSD": 939
+      "price": "R$ 46,99",
+      "priceUSD": 4699
     },
     "275850": {
       "name": "No Man's Sky",
@@ -9873,8 +9873,8 @@
         43,
         62
       ],
-      "price": "R$ 4,69",
-      "priceUSD": 469
+      "price": "R$ 46,99",
+      "priceUSD": 4699
     },
     "298110": {
       "name": "Far Cry 4",
@@ -10061,8 +10061,8 @@
         61,
         62
       ],
-      "price": "R$ 15,37",
-      "priceUSD": 1537
+      "price": "R$ 61,50",
+      "priceUSD": 6150
     },
     "308600": {
       "name": "Skillshot City",
@@ -10111,8 +10111,8 @@
         44,
         62
       ],
-      "price": "R$ 9,39",
-      "priceUSD": 939
+      "price": "R$ 46,99",
+      "priceUSD": 4699
     },
     "312520": {
       "name": "Rain World",
@@ -10707,8 +10707,8 @@
         44,
         62
       ],
-      "price": "R$ 7,29",
-      "priceUSD": 729
+      "price": "R$ 72,99",
+      "priceUSD": 7299
     },
     "374040": {
       "name": "Portal Knights",
@@ -10891,8 +10891,8 @@
         44,
         62
       ],
-      "price": "R$ 20,24",
-      "priceUSD": 2024
+      "price": "R$ 44,99",
+      "priceUSD": 4499
     },
     "391540": {
       "name": "Undertale",
@@ -11231,8 +11231,8 @@
         44,
         62
       ],
-      "price": "R$ 22,74",
-      "priceUSD": 2274
+      "price": "R$ 90,99",
+      "priceUSD": 9099
     },
     "436180": {
       "name": "Spacelords",
@@ -11486,8 +11486,8 @@
         43,
         62
       ],
-      "price": "R$ 26,85",
-      "priceUSD": 2685
+      "price": "R$ 89,50",
+      "priceUSD": 8950
     },
     "460930": {
       "name": "Tom Clancy's Ghost Recon® Wildlands",
@@ -11621,8 +11621,8 @@
         17,
         62
       ],
-      "price": "R$ 3,59",
-      "priceUSD": 359
+      "price": "R$ 59,99",
+      "priceUSD": 5999
     },
     "473690": {
       "name": "Absolver",
@@ -11644,8 +11644,8 @@
         43,
         62
       ],
-      "price": "R$ 8,89",
-      "priceUSD": 889
+      "price": "R$ 88,99",
+      "priceUSD": 8899
     },
     "489520": {
       "name": "Minion Masters",
@@ -11708,8 +11708,8 @@
         42,
         62
       ],
-      "price": "R$ 90,73",
-      "priceUSD": 9073
+      "price": "R$ 149,00",
+      "priceUSD": 14900
     },
     "493520": {
       "name": "GTFO",
@@ -12350,8 +12350,8 @@
         29,
         62
       ],
-      "price": "R$ 23,99",
-      "priceUSD": 2399
+      "price": "R$ 5,99",
+      "priceUSD": 599
     },
     "587520": {
       "name": "Dungeons of Sundaria",
@@ -12612,8 +12612,8 @@
         36,
         22
       ],
-      "price": "R$ 34,93",
-      "priceUSD": 3493
+      "price": "R$ 49,90",
+      "priceUSD": 4990
     },
     "619820": {
       "name": "Heroes of Hammerwatch II",
@@ -13558,8 +13558,8 @@
         43,
         62
       ],
-      "price": "R$ 37,99",
-      "priceUSD": 3799
+      "price": "R$ 5,69",
+      "priceUSD": 569
     },
     "815370": {
       "name": "Green Hell",
@@ -13761,7 +13761,7 @@
     "892970": {
       "name": "Valheim",
       "appid": 892970,
-      "totalHours": 350.9166666666667,
+      "totalHours": 357.15000000000003,
       "owners": [
         "Lírio",
         "Nino"
@@ -14427,8 +14427,8 @@
         44,
         62
       ],
-      "price": "R$ 139,99",
-      "priceUSD": 13999
+      "price": "R$ 199,99",
+      "priceUSD": 19999
     },
     "1087760": {
       "name": "The Gunk",
@@ -14992,8 +14992,8 @@
         23,
         62
       ],
-      "price": "R$ 56,24",
-      "priceUSD": 5624
+      "price": "R$ 74,99",
+      "priceUSD": 7499
     },
     "1233410": {
       "name": "MicroWorks",
@@ -15003,7 +15003,26 @@
         "Bambo"
       ],
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/1233410/capsule_sm_120.jpg",
-      "categories": [],
+      "categories": [
+        2,
+        1,
+        49,
+        36,
+        22,
+        13,
+        30,
+        64,
+        67,
+        66,
+        68,
+        78,
+        69,
+        23,
+        15,
+        25,
+        17,
+        62
+      ],
       "price": null,
       "priceUSD": 0
     },
@@ -16178,8 +16197,8 @@
         23,
         62
       ],
-      "price": "R$ 98,67",
-      "priceUSD": 9867
+      "price": "R$ 299,00",
+      "priceUSD": 29900
     },
     "1782210": {
       "name": "Crab Game",
@@ -16227,7 +16246,7 @@
     "1812620": {
       "name": "DSX",
       "appid": 1812620,
-      "totalHours": 339.25,
+      "totalHours": 339.76666666666665,
       "owners": [
         "Lírio"
       ],
@@ -17996,8 +18015,8 @@
         23,
         62
       ],
-      "price": "R$ 16,99",
-      "priceUSD": 1699
+      "price": "R$ 10,19",
+      "priceUSD": 1019
     },
     "3846120": {
       "name": "MineMogul",
@@ -18298,8 +18317,8 @@
         70,
         62
       ],
-      "price": "R$ 11,99",
-      "priceUSD": 1199
+      "price": "R$ 19,99",
+      "priceUSD": 1999
     }
   },
   "players": {
@@ -18314,13 +18333,11 @@
       "avatarmedium": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_medium.jpg",
       "avatarfull": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_full.jpg",
       "avatarhash": "ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7",
-      "lastlogoff": 1795836789,
+      "lastlogoff": 1796050725,
       "personastate": 1,
       "primaryclanid": "103582791461380450",
       "timecreated": 1413045173,
       "personastateflags": 0,
-      "gameextrainfo": "DSX",
-      "gameid": "1812620",
       "loccountrycode": "TW"
     },
     "Carrot": {
@@ -18341,37 +18358,6 @@
       "personastateflags": 0,
       "loccountrycode": "BR"
     },
-    "Bambo": {
-      "steamid": "76561199148095723",
-      "communityvisibilitystate": 3,
-      "profilestate": 1,
-      "personaname": "Bambohdh",
-      "commentpermission": 2,
-      "profileurl": "https://steamcommunity.com/profiles/76561199148095723/",
-      "avatar": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4_full.jpg",
-      "avatarhash": "268893744c7dbf2313351603412cb029e279c0d4",
-      "lastlogoff": 1795236304,
-      "personastate": 0,
-      "primaryclanid": "103582791429521408",
-      "timecreated": 1614905012,
-      "personastateflags": 0
-    },
-    "Kiri": {
-      "steamid": "76561199011715965",
-      "communityvisibilitystate": 1,
-      "profilestate": 1,
-      "personaname": "Kiri",
-      "profileurl": "https://steamcommunity.com/profiles/76561199011715965/",
-      "avatar": "https://avatars.steamstatic.com/4a2ee12a293182b7f826e94cb47ca51736db79c7.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/4a2ee12a293182b7f826e94cb47ca51736db79c7_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/4a2ee12a293182b7f826e94cb47ca51736db79c7_full.jpg",
-      "avatarhash": "4a2ee12a293182b7f826e94cb47ca51736db79c7",
-      "lastlogoff": 1794725035,
-      "personastate": 0,
-      "personastateflags": 0
-    },
     "Nino": {
       "steamid": "76561198394798327",
       "communityvisibilitystate": 3,
@@ -18383,14 +18369,12 @@
       "avatarmedium": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_medium.jpg",
       "avatarfull": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_full.jpg",
       "avatarhash": "234b8ccbb1d4c5e910628a4593f6d5cf491b9efc",
-      "lastlogoff": 1795924637,
+      "lastlogoff": 1796050723,
       "personastate": 1,
       "realname": "Carlos Henrique Moreira",
       "primaryclanid": "103582791429521408",
       "timecreated": 1496527778,
       "personastateflags": 0,
-      "gameextrainfo": "Valheim",
-      "gameid": "892970",
       "loccountrycode": "BR",
       "locstatecode": "15",
       "loccityid": 7726
@@ -18414,6 +18398,37 @@
       "personastateflags": 0,
       "loccountrycode": "BR",
       "locstatecode": "27"
+    },
+    "Kiri": {
+      "steamid": "76561199011715965",
+      "communityvisibilitystate": 1,
+      "profilestate": 1,
+      "personaname": "Kiri",
+      "profileurl": "https://steamcommunity.com/profiles/76561199011715965/",
+      "avatar": "https://avatars.steamstatic.com/4a2ee12a293182b7f826e94cb47ca51736db79c7.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/4a2ee12a293182b7f826e94cb47ca51736db79c7_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/4a2ee12a293182b7f826e94cb47ca51736db79c7_full.jpg",
+      "avatarhash": "4a2ee12a293182b7f826e94cb47ca51736db79c7",
+      "lastlogoff": 1794725035,
+      "personastate": 0,
+      "personastateflags": 0
+    },
+    "Bambo": {
+      "steamid": "76561199148095723",
+      "communityvisibilitystate": 3,
+      "profilestate": 1,
+      "personaname": "Bambohdh",
+      "commentpermission": 2,
+      "profileurl": "https://steamcommunity.com/profiles/76561199148095723/",
+      "avatar": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4_full.jpg",
+      "avatarhash": "268893744c7dbf2313351603412cb029e279c0d4",
+      "lastlogoff": 1795236304,
+      "personastate": 0,
+      "primaryclanid": "103582791429521408",
+      "timecreated": 1614905012,
+      "personastateflags": 0
     }
   }
 }
