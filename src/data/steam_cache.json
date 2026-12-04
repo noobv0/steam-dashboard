@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T06:41:29.499Z",
+  "timestamp": "2026-12-04T14:39:20.153Z",
   "data": {
     "Lírio": [
       {
@@ -2881,14 +2881,15 @@
       {
         "appid": 960090,
         "name": "Bloons TD 6",
-        "playtime_forever": 19630,
+        "playtime_2weeks": 111,
+        "playtime_forever": 19741,
         "img_icon_url": "76d8b4bada83faacd7e9dc5af4e9f5eed7b511f6",
         "has_community_visible_stats": true,
-        "playtime_windows_forever": 19376,
+        "playtime_windows_forever": 19487,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 254,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1793843049,
+        "rtime_last_played": 1796332240,
         "playtime_disconnected": 0
       },
       {
@@ -3266,14 +3267,15 @@
       {
         "appid": 1172470,
         "name": "Apex Legends",
-        "playtime_forever": 10653,
+        "playtime_2weeks": 62,
+        "playtime_forever": 10716,
         "img_icon_url": "8986dd626da56db5f3fe09bc1b8871739de8b00d",
         "has_community_visible_stats": true,
-        "playtime_windows_forever": 10653,
+        "playtime_windows_forever": 10716,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 0,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1772587584,
+        "rtime_last_played": 1796343694,
         "playtime_disconnected": 0
       },
       {
@@ -4905,8 +4907,8 @@
       {
         "appid": 227300,
         "name": "Euro Truck Simulator 2",
-        "playtime_2weeks": 483,
-        "playtime_forever": 1129,
+        "playtime_2weeks": 683,
+        "playtime_forever": 1329,
         "img_icon_url": "adc18a4fc9adc0330144b76d61cbda68bb2394a0",
         "has_community_visible_stats": true
       },
@@ -5474,7 +5476,6 @@
       {
         "appid": 1422450,
         "name": "Deadlock",
-        "playtime_2weeks": 158,
         "playtime_forever": 497,
         "img_icon_url": "f6da1420a173324d49bcd470fa3eee781ad0fa5e"
       },
@@ -6976,7 +6977,7 @@
       {
         "appid": 3678970,
         "name": "TBH: Task Bar Hero",
-        "playtime_2weeks": 3,
+        "playtime_2weeks": 2,
         "playtime_forever": 79225,
         "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
         "has_community_visible_stats": true
@@ -7005,8 +7006,8 @@
       {
         "appid": 4262460,
         "name": "ROB RUN",
-        "playtime_2weeks": 161,
-        "playtime_forever": 161,
+        "playtime_2weeks": 288,
+        "playtime_forever": 288,
         "img_icon_url": "6925066dc70cf9453455a8c1db9539521a116f63",
         "content_descriptorids": [
           1,
@@ -7808,8 +7809,8 @@
         29,
         62
       ],
-      "price": "R$ 11,80",
-      "priceUSD": 1180
+      "price": "R$ 59,00",
+      "priceUSD": 5900
     },
     "17410": {
       "name": "Mirror's Edge",
@@ -7826,8 +7827,8 @@
         43,
         62
       ],
-      "price": "R$ 38,15",
-      "priceUSD": 3815
+      "price": "R$ 109,00",
+      "priceUSD": 10900
     },
     "20900": {
       "name": "The Witcher: Enhanced Edition",
@@ -7925,8 +7926,8 @@
         25,
         62
       ],
-      "price": "R$ 89,00",
-      "priceUSD": 8900
+      "price": "R$ 22,25",
+      "priceUSD": 2225
     },
     "25000": {
       "name": "Overgrowth",
@@ -7972,8 +7973,8 @@
         43,
         62
       ],
-      "price": "R$ 24,99",
-      "priceUSD": 2499
+      "price": "R$ 1,99",
+      "priceUSD": 199
     },
     "42910": {
       "name": "Magicka",
@@ -8181,8 +8182,8 @@
         44,
         62
       ],
-      "price": "R$ 79,90",
-      "priceUSD": 7990
+      "price": "R$ 15,98",
+      "priceUSD": 1598
     },
     "200210": {
       "name": "Realm of the Mad God Exalt",
@@ -8262,8 +8263,8 @@
         44,
         62
       ],
-      "price": "R$ 7,49",
-      "priceUSD": 749
+      "price": "R$ 24,99",
+      "priceUSD": 2499
     },
     "207140": {
       "name": "SpeedRunners",
@@ -8569,8 +8570,8 @@
         44,
         62
       ],
-      "price": "R$ 89,00",
-      "priceUSD": 8900
+      "price": "R$ 22,25",
+      "priceUSD": 2225
     },
     "223750": {
       "name": "DCS World Steam Edition",
@@ -8637,7 +8638,7 @@
     "227300": {
       "name": "Euro Truck Simulator 2",
       "appid": 227300,
-      "totalHours": 18.816666666666666,
+      "totalHours": 22.15,
       "owners": [
         "Dudu"
       ],
@@ -8912,8 +8913,8 @@
         44,
         62
       ],
-      "price": "R$ 8,39",
-      "priceUSD": 839
+      "price": "R$ 27,99",
+      "priceUSD": 2799
     },
     "238960": {
       "name": "Path of Exile",
@@ -9120,8 +9121,8 @@
         17,
         62
       ],
-      "price": "R$ 14,99",
-      "priceUSD": 1499
+      "price": "R$ 59,99",
+      "priceUSD": 5999
     },
     "246620": {
       "name": "Plague Inc: Evolved",
@@ -9409,8 +9410,8 @@
         25,
         62
       ],
-      "price": "R$ 89,00",
-      "priceUSD": 8900
+      "price": "R$ 22,25",
+      "priceUSD": 2225
     },
     "255520": {
       "name": "Viscera Cleanup Detail: Shadow Warrior",
@@ -9774,8 +9775,8 @@
         44,
         62
       ],
-      "price": "R$ 12,90",
-      "priceUSD": 1290
+      "price": "R$ 129,00",
+      "priceUSD": 12900
     },
     "289650": {
       "name": "Assassin's Creed Unity",
@@ -10748,8 +10749,8 @@
         44,
         62
       ],
-      "price": "R$ 5,54",
-      "priceUSD": 554
+      "price": "R$ 36,99",
+      "priceUSD": 3699
     },
     "375230": {
       "name": "Warhammer 40,000: Eternal Crusade",
@@ -10806,8 +10807,8 @@
         43,
         62
       ],
-      "price": "R$ 69,99",
-      "priceUSD": 6999
+      "price": "R$ 27,99",
+      "priceUSD": 2799
     },
     "383270": {
       "name": "Hue",
@@ -10927,8 +10928,8 @@
         42,
         62
       ],
-      "price": "R$ 19,99",
-      "priceUSD": 1999
+      "price": "R$ 3,99",
+      "priceUSD": 399
     },
     "394310": {
       "name": "Punch Club",
@@ -11215,8 +11216,8 @@
         43,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 11,99",
+      "priceUSD": 1199
     },
     "435150": {
       "name": "Divinity: Original Sin 2",
@@ -11745,8 +11746,8 @@
         18,
         62
       ],
-      "price": "R$ 74,99",
-      "priceUSD": 7499
+      "price": "R$ 18,74",
+      "priceUSD": 1874
     },
     "496300": {
       "name": "Kingdom: New Lands",
@@ -11919,8 +11920,8 @@
         42,
         62
       ],
-      "price": "R$ 107,99",
-      "priceUSD": 10799
+      "price": "R$ 75,59",
+      "priceUSD": 7559
     },
     "527230": {
       "name": "For The King",
@@ -11977,8 +11978,8 @@
         30,
         62
       ],
-      "price": "R$ 34,99",
-      "priceUSD": 3499
+      "price": "R$ 9,44",
+      "priceUSD": 944
     },
     "537180": {
       "name": "Digimon Masters Online",
@@ -12265,8 +12266,8 @@
         61,
         62
       ],
-      "price": "R$ 129,00",
-      "priceUSD": 12900
+      "price": "R$ 33,54",
+      "priceUSD": 3354
     },
     "582500": {
       "name": "We Were Here",
@@ -12526,8 +12527,8 @@
         61,
         62
       ],
-      "price": "R$ 32,25",
-      "priceUSD": 3225
+      "price": "R$ 129,00",
+      "priceUSD": 12900
     },
     "601510": {
       "name": "Yu-Gi-Oh! Duel Links",
@@ -13030,8 +13031,8 @@
         23,
         62
       ],
-      "price": "R$ 14,99",
-      "priceUSD": 1499
+      "price": "R$ 149,99",
+      "priceUSD": 14999
     },
     "683320": {
       "name": "GRIS",
@@ -13194,8 +13195,6 @@
       "categories": [
         2,
         1,
-        49,
-        36,
         9,
         38,
         22,
@@ -13203,8 +13202,8 @@
         23,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 46,99",
+      "priceUSD": 4699
     },
     "728880": {
       "name": "Overcooked! 2",
@@ -13347,8 +13346,8 @@
         25,
         62
       ],
-      "price": "R$ 89,00",
-      "priceUSD": 8900
+      "price": "R$ 35,60",
+      "priceUSD": 3560
     },
     "751780": {
       "name": "Forager",
@@ -13718,8 +13717,8 @@
         79,
         62
       ],
-      "price": "R$ 39,99",
-      "priceUSD": 3999
+      "price": "R$ 9,99",
+      "priceUSD": 999
     },
     "868270": {
       "name": "The Cycle: Frontier",
@@ -13902,7 +13901,7 @@
     "960090": {
       "name": "Bloons TD 6",
       "appid": 960090,
-      "totalHours": 426.55,
+      "totalHours": 428.4,
       "owners": [
         "Lírio",
         "Dudu"
@@ -14692,8 +14691,8 @@
         43,
         61
       ],
-      "price": "R$ 39,80",
-      "priceUSD": 3980
+      "price": "R$ 199,00",
+      "priceUSD": 19900
     },
     "1172450": {
       "name": "Carto",
@@ -14718,7 +14717,7 @@
     "1172470": {
       "name": "Apex Legends",
       "appid": 1172470,
-      "totalHours": 186.20000000000002,
+      "totalHours": 187.25,
       "owners": [
         "Lírio",
         "Bambo"
@@ -14894,8 +14893,8 @@
         17,
         62
       ],
-      "price": "R$ 107,99",
-      "priceUSD": 10799
+      "price": "R$ 59,39",
+      "priceUSD": 5939
     },
     "1203620": {
       "name": "Enshrouded",
@@ -15056,8 +15055,8 @@
         42,
         43
       ],
-      "price": "R$ 13,35",
-      "priceUSD": 1335
+      "price": "R$ 89,00",
+      "priceUSD": 8900
     },
     "1238810": {
       "name": "Battlefield™ V",
@@ -15077,8 +15076,8 @@
         29,
         61
       ],
-      "price": "R$ 11,45",
-      "priceUSD": 1145
+      "price": "R$ 229,00",
+      "priceUSD": 22900
     },
     "1238840": {
       "name": "Battlefield™ 1",
@@ -15110,8 +15109,8 @@
         29,
         61
       ],
-      "price": "R$ 9,95",
-      "priceUSD": 995
+      "price": "R$ 199,00",
+      "priceUSD": 19900
     },
     "1245620": {
       "name": "ELDEN RING",
@@ -15379,8 +15378,8 @@
         61,
         62
       ],
-      "price": "R$ 116,99",
-      "priceUSD": 11699
+      "price": "R$ 81,89",
+      "priceUSD": 8189
     },
     "1377580": {
       "name": "Soulworker",
@@ -15518,8 +15517,8 @@
         61,
         62
       ],
-      "price": "R$ 169,00",
-      "priceUSD": 16900
+      "price": "R$ 33,80",
+      "priceUSD": 3380
     },
     "1449560": {
       "name": "Metro Exodus Enhanced Edition",
@@ -15541,8 +15540,8 @@
         43,
         62
       ],
-      "price": "R$ 14,90",
-      "priceUSD": 1490
+      "price": "R$ 149,00",
+      "priceUSD": 14900
     },
     "1449850": {
       "name": "Yu-Gi-Oh!  Master Duel",
@@ -15761,8 +15760,8 @@
         70,
         61
       ],
-      "price": "R$ 12,45",
-      "priceUSD": 1245
+      "price": "R$ 249,00",
+      "priceUSD": 24900
     },
     "1549250": {
       "name": "Undecember",
@@ -15956,8 +15955,8 @@
         23,
         62
       ],
-      "price": "R$ 88,99",
-      "priceUSD": 8899
+      "price": "R$ 62,29",
+      "priceUSD": 6229
     },
     "1625450": {
       "name": "Muck",
@@ -16383,8 +16382,8 @@
         69,
         62
       ],
-      "price": "R$ 53,59",
-      "priceUSD": 5359
+      "price": "R$ 79,99",
+      "priceUSD": 7999
     },
     "1919460": {
       "name": "Seraph's Last Stand",
@@ -16426,8 +16425,8 @@
         22,
         35
       ],
-      "price": "R$ 47,70",
-      "priceUSD": 4770
+      "price": "R$ 159,00",
+      "priceUSD": 15900
     },
     "1942280": {
       "name": "Brotato",
@@ -16855,8 +16854,8 @@
         61,
         62
       ],
-      "price": "R$ 169,00",
-      "priceUSD": 16900
+      "price": "R$ 126,75",
+      "priceUSD": 12675
     },
     "2289970": {
       "name": "In Sink: A Co-Op Escape Prologue",
@@ -17157,8 +17156,8 @@
         23,
         62
       ],
-      "price": "R$ 30,49",
-      "priceUSD": 3049
+      "price": "R$ 25,49",
+      "priceUSD": 2549
     },
     "2617700": {
       "name": "Tinkerlands",
@@ -18043,8 +18042,8 @@
         23,
         62
       ],
-      "price": "R$ 46,99",
-      "priceUSD": 4699
+      "price": "R$ 37,59",
+      "priceUSD": 3759
     },
     "3862670": {
       "name": "Shelldiver",
@@ -18278,7 +18277,7 @@
     "4262460": {
       "name": "ROB RUN",
       "appid": 4262460,
-      "totalHours": 2.683333333333333,
+      "totalHours": 4.8,
       "owners": [
         "Nino"
       ],
@@ -18376,6 +18375,27 @@
     }
   },
   "players": {
+    "Nino": {
+      "steamid": "76561198394798327",
+      "communityvisibilitystate": 3,
+      "profilestate": 1,
+      "personaname": "Nino",
+      "commentpermission": 1,
+      "profileurl": "https://steamcommunity.com/profiles/76561198394798327/",
+      "avatar": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_full.jpg",
+      "avatarhash": "234b8ccbb1d4c5e910628a4593f6d5cf491b9efc",
+      "lastlogoff": 1796347631,
+      "personastate": 3,
+      "realname": "Carlos Henrique Moreira",
+      "primaryclanid": "103582791429521408",
+      "timecreated": 1496527778,
+      "personastateflags": 0,
+      "loccountrycode": "BR",
+      "locstatecode": "15",
+      "loccityid": 7726
+    },
     "Kiri": {
       "steamid": "76561199011715965",
       "communityvisibilitystate": 1,
@@ -18389,24 +18409,6 @@
       "lastlogoff": 1794725035,
       "personastate": 0,
       "personastateflags": 0
-    },
-    "Lírio": {
-      "steamid": "76561198158302059",
-      "communityvisibilitystate": 3,
-      "profilestate": 1,
-      "personaname": "guitarhero",
-      "commentpermission": 1,
-      "profileurl": "https://steamcommunity.com/id/jitayingxiong/",
-      "avatar": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_full.jpg",
-      "avatarhash": "ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7",
-      "lastlogoff": 1796050725,
-      "personastate": 4,
-      "primaryclanid": "103582791461380450",
-      "timecreated": 1413045173,
-      "personastateflags": 0,
-      "loccountrycode": "TW"
     },
     "Bambo": {
       "steamid": "76561199148095723",
@@ -18424,6 +18426,24 @@
       "primaryclanid": "103582791429521408",
       "timecreated": 1614905012,
       "personastateflags": 0
+    },
+    "Lírio": {
+      "steamid": "76561198158302059",
+      "communityvisibilitystate": 3,
+      "profilestate": 1,
+      "personaname": "guitarhero",
+      "commentpermission": 1,
+      "profileurl": "https://steamcommunity.com/id/jitayingxiong/",
+      "avatar": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_full.jpg",
+      "avatarhash": "ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7",
+      "lastlogoff": 1796050725,
+      "personastate": 1,
+      "primaryclanid": "103582791461380450",
+      "timecreated": 1413045173,
+      "personastateflags": 0,
+      "loccountrycode": "TW"
     },
     "Carrot": {
       "steamid": "76561199001083134",
@@ -18462,27 +18482,6 @@
       "personastateflags": 0,
       "loccountrycode": "BR",
       "locstatecode": "27"
-    },
-    "Nino": {
-      "steamid": "76561198394798327",
-      "communityvisibilitystate": 3,
-      "profilestate": 1,
-      "personaname": "Nino",
-      "commentpermission": 1,
-      "profileurl": "https://steamcommunity.com/profiles/76561198394798327/",
-      "avatar": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_full.jpg",
-      "avatarhash": "234b8ccbb1d4c5e910628a4593f6d5cf491b9efc",
-      "lastlogoff": 1796263611,
-      "personastate": 0,
-      "realname": "Carlos Henrique Moreira",
-      "primaryclanid": "103582791429521408",
-      "timecreated": 1496527778,
-      "personastateflags": 0,
-      "loccountrycode": "BR",
-      "locstatecode": "15",
-      "loccityid": 7726
     }
   }
 }
