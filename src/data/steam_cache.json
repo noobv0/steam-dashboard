@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T15:29:21.833Z",
+  "timestamp": "2026-12-06T15:32:48.814Z",
   "data": {
     "Lírio": [
       {
@@ -507,7 +507,7 @@
       {
         "appid": 230410,
         "name": "Warframe",
-        "playtime_2weeks": 944,
+        "playtime_2weeks": 910,
         "playtime_forever": 131890,
         "img_icon_url": "22064646470f4c53388ba87774c7ac10f0a91ffa",
         "has_community_visible_stats": true,
@@ -2855,7 +2855,7 @@
       {
         "appid": 920490,
         "name": "Driver Booster for Steam",
-        "playtime_2weeks": 5,
+        "playtime_2weeks": 1,
         "playtime_forever": 704,
         "img_icon_url": "94884ac2921d269ded69fe4a9f478c3a85fb45b8",
         "playtime_windows_forever": 704,
@@ -4523,7 +4523,6 @@
       {
         "appid": 3419430,
         "name": "Bongo Cat",
-        "playtime_2weeks": 4,
         "playtime_forever": 261480,
         "img_icon_url": "b25d4b846c745bdf809f5657af00298e0ae62465",
         "has_community_visible_stats": true,
@@ -4856,7 +4855,8 @@
       {
         "appid": 108600,
         "name": "Project Zomboid",
-        "playtime_forever": 25535,
+        "playtime_2weeks": 95,
+        "playtime_forever": 25630,
         "img_icon_url": "2bd4642ae337e378e7b04a19d19683425c5f81a4",
         "content_descriptorids": [
           2,
@@ -5550,8 +5550,8 @@
       {
         "appid": 2212330,
         "name": "Your Only Move Is HUSTLE",
-        "playtime_2weeks": 191,
-        "playtime_forever": 7380,
+        "playtime_2weeks": 376,
+        "playtime_forever": 7595,
         "img_icon_url": "4e19013b714ac16a381c64cbc951ac3d56bf4a8a",
         "has_community_visible_stats": true
       },
@@ -6609,7 +6609,7 @@
       {
         "appid": 920490,
         "name": "Driver Booster for Steam",
-        "playtime_2weeks": 7,
+        "playtime_2weeks": 2,
         "playtime_forever": 1088,
         "img_icon_url": "94884ac2921d269ded69fe4a9f478c3a85fb45b8"
       },
@@ -6950,7 +6950,7 @@
       {
         "appid": 3228590,
         "name": "Deadzone: Rogue",
-        "playtime_2weeks": 51,
+        "playtime_2weeks": 40,
         "playtime_forever": 3769,
         "img_icon_url": "ae783ad4b1b248b1f5e1969a54c24ddd15bdc227",
         "has_community_visible_stats": true
@@ -6978,8 +6978,8 @@
       {
         "appid": 3678970,
         "name": "TBH: Task Bar Hero",
-        "playtime_2weeks": 9,
-        "playtime_forever": 79232,
+        "playtime_2weeks": 10,
+        "playtime_forever": 79233,
         "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
         "has_community_visible_stats": true
       },
@@ -7974,8 +7974,8 @@
         43,
         62
       ],
-      "price": "R$ 1,99",
-      "priceUSD": 199
+      "price": "R$ 24,99",
+      "priceUSD": 2499
     },
     "42910": {
       "name": "Magicka",
@@ -8091,7 +8091,7 @@
     "108600": {
       "name": "Project Zomboid",
       "appid": 108600,
-      "totalHours": 488.31666666666666,
+      "totalHours": 489.90000000000003,
       "owners": [
         "Dudu",
         "Nino"
@@ -9019,8 +9019,8 @@
         42,
         62
       ],
-      "price": "R$ 11,99",
-      "priceUSD": 1199
+      "price": "R$ 29,99",
+      "priceUSD": 2999
     },
     "241930": {
       "name": "Middle-earth™: Shadow of Mordor™",
@@ -9224,8 +9224,8 @@
         23,
         62
       ],
-      "price": "R$ 8,99",
-      "priceUSD": 899
+      "price": "R$ 35,99",
+      "priceUSD": 3599
     },
     "249130": {
       "name": "LEGO® MARVEL Super Heroes",
@@ -9697,8 +9697,8 @@
         44,
         62
       ],
-      "price": "R$ 23,99",
-      "priceUSD": 2399
+      "price": "R$ 59,99",
+      "priceUSD": 5999
     },
     "285920": {
       "name": "TerraTech",
@@ -9924,8 +9924,8 @@
         25,
         62
       ],
-      "price": "R$ 13,00",
-      "priceUSD": 1300
+      "price": "R$ 45,99",
+      "priceUSD": 4599
     },
     "301520": {
       "name": "Robocraft",
@@ -12369,8 +12369,8 @@
         29,
         62
       ],
-      "price": "R$ 5,99",
-      "priceUSD": 599
+      "price": "R$ 23,99",
+      "priceUSD": 2399
     },
     "587520": {
       "name": "Dungeons of Sundaria",
@@ -12983,8 +12983,8 @@
         44,
         62
       ],
-      "price": "R$ 6,00",
-      "priceUSD": 600
+      "price": "R$ 15,00",
+      "priceUSD": 1500
     },
     "677340": {
       "name": "The Colonists",
@@ -13605,8 +13605,8 @@
         42,
         62
       ],
-      "price": "R$ 8,20",
-      "priceUSD": 820
+      "price": "R$ 47,49",
+      "priceUSD": 4749
     },
     "829280": {
       "name": "Kaze and the Wild Masks",
@@ -13827,8 +13827,8 @@
         23,
         62
       ],
-      "price": "R$ 13,39",
-      "priceUSD": 1339
+      "price": "R$ 133,90",
+      "priceUSD": 13390
     },
     "899440": {
       "name": "GOD EATER 3",
@@ -14363,8 +14363,8 @@
         25,
         62
       ],
-      "price": "R$ 1,74",
-      "priceUSD": 174
+      "price": "R$ 3,49",
+      "priceUSD": 349
     },
     "1070580": {
       "name": "Drift86",
@@ -14947,8 +14947,8 @@
         18,
         62
       ],
-      "price": "R$ 17,39",
-      "priceUSD": 1739
+      "price": "R$ 57,99",
+      "priceUSD": 5799
     },
     "1222670": {
       "name": "The Sims™ 4",
@@ -16723,7 +16723,7 @@
     "2212330": {
       "name": "Your Only Move Is HUSTLE",
       "appid": 2212330,
-      "totalHours": 128.53333333333333,
+      "totalHours": 132.11666666666667,
       "owners": [
         "Lírio",
         "Dudu",
@@ -17457,8 +17457,8 @@
         23,
         62
       ],
-      "price": "R$ 14,87",
-      "priceUSD": 1487
+      "price": "R$ 23,99",
+      "priceUSD": 2399
     },
     "2950790": {
       "name": "IRON NEST: Heavy Turret Simulator",
@@ -17964,7 +17964,7 @@
     "3678970": {
       "name": "TBH: Task Bar Hero",
       "appid": 3678970,
-      "totalHours": 2088.1666666666665,
+      "totalHours": 2088.1833333333334,
       "owners": [
         "Lírio",
         "Nino"
@@ -18376,25 +18376,22 @@
     }
   },
   "players": {
-    "Dudu": {
-      "steamid": "76561198833523657",
+    "Bambo": {
+      "steamid": "76561199148095723",
       "communityvisibilitystate": 3,
       "profilestate": 1,
-      "personaname": "Anatoli",
-      "commentpermission": 1,
-      "profileurl": "https://steamcommunity.com/id/somdemotosserra/",
-      "avatar": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209_full.jpg",
-      "avatarhash": "99a251d72d4d64c8bfb690e2f5a6f3cac20cd209",
-      "lastlogoff": 1795375252,
+      "personaname": "Bambohdh",
+      "commentpermission": 2,
+      "profileurl": "https://steamcommunity.com/profiles/76561199148095723/",
+      "avatar": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4_full.jpg",
+      "avatarhash": "268893744c7dbf2313351603412cb029e279c0d4",
+      "lastlogoff": 1796446914,
       "personastate": 0,
-      "realname": "Eduardo Peralta",
       "primaryclanid": "103582791429521408",
-      "timecreated": 1525126593,
-      "personastateflags": 0,
-      "loccountrycode": "BR",
-      "locstatecode": "27"
+      "timecreated": 1614905012,
+      "personastateflags": 0
     },
     "Carrot": {
       "steamid": "76561199001083134",
@@ -18414,23 +18411,6 @@
       "personastateflags": 0,
       "loccountrycode": "BR"
     },
-    "Bambo": {
-      "steamid": "76561199148095723",
-      "communityvisibilitystate": 3,
-      "profilestate": 1,
-      "personaname": "Bambohdh",
-      "commentpermission": 2,
-      "profileurl": "https://steamcommunity.com/profiles/76561199148095723/",
-      "avatar": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/268893744c7dbf2313351603412cb029e279c0d4_full.jpg",
-      "avatarhash": "268893744c7dbf2313351603412cb029e279c0d4",
-      "lastlogoff": 1796446914,
-      "personastate": 0,
-      "primaryclanid": "103582791429521408",
-      "timecreated": 1614905012,
-      "personastateflags": 0
-    },
     "Nino": {
       "steamid": "76561198394798327",
       "communityvisibilitystate": 3,
@@ -18442,8 +18422,8 @@
       "avatarmedium": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_medium.jpg",
       "avatarfull": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_full.jpg",
       "avatarhash": "234b8ccbb1d4c5e910628a4593f6d5cf491b9efc",
-      "lastlogoff": 1796442241,
-      "personastate": 3,
+      "lastlogoff": 1796530581,
+      "personastate": 1,
       "realname": "Carlos Henrique Moreira",
       "primaryclanid": "103582791429521408",
       "timecreated": 1496527778,
@@ -18451,24 +18431,6 @@
       "loccountrycode": "BR",
       "locstatecode": "15",
       "loccityid": 7726
-    },
-    "Lírio": {
-      "steamid": "76561198158302059",
-      "communityvisibilitystate": 3,
-      "profilestate": 1,
-      "personaname": "guitarhero",
-      "commentpermission": 1,
-      "profileurl": "https://steamcommunity.com/id/jitayingxiong/",
-      "avatar": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_full.jpg",
-      "avatarhash": "ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7",
-      "lastlogoff": 1796451552,
-      "personastate": 1,
-      "primaryclanid": "103582791461380450",
-      "timecreated": 1413045173,
-      "personastateflags": 0,
-      "loccountrycode": "TW"
     },
     "Kiri": {
       "steamid": "76561199011715965",
@@ -18483,6 +18445,44 @@
       "lastlogoff": 1794725035,
       "personastate": 0,
       "personastateflags": 0
+    },
+    "Dudu": {
+      "steamid": "76561198833523657",
+      "communityvisibilitystate": 3,
+      "profilestate": 1,
+      "personaname": "Anatoli",
+      "commentpermission": 1,
+      "profileurl": "https://steamcommunity.com/id/somdemotosserra/",
+      "avatar": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209_full.jpg",
+      "avatarhash": "99a251d72d4d64c8bfb690e2f5a6f3cac20cd209",
+      "lastlogoff": 1796535416,
+      "personastate": 0,
+      "realname": "Eduardo Peralta",
+      "primaryclanid": "103582791429521408",
+      "timecreated": 1525126593,
+      "personastateflags": 0,
+      "loccountrycode": "BR",
+      "locstatecode": "27"
+    },
+    "Lírio": {
+      "steamid": "76561198158302059",
+      "communityvisibilitystate": 3,
+      "profilestate": 1,
+      "personaname": "guitarhero",
+      "commentpermission": 1,
+      "profileurl": "https://steamcommunity.com/id/jitayingxiong/",
+      "avatar": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_full.jpg",
+      "avatarhash": "ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7",
+      "lastlogoff": 1796511156,
+      "personastate": 4,
+      "primaryclanid": "103582791461380450",
+      "timecreated": 1413045173,
+      "personastateflags": 0,
+      "loccountrycode": "TW"
     }
   }
 }
