@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T18:54:28.161Z",
+  "timestamp": "2026-12-08T18:00:20.041Z",
   "data": {
     "Lírio": [
       {
@@ -507,15 +507,15 @@
       {
         "appid": 230410,
         "name": "Warframe",
-        "playtime_2weeks": 866,
-        "playtime_forever": 131890,
+        "playtime_2weeks": 867,
+        "playtime_forever": 131891,
         "img_icon_url": "22064646470f4c53388ba87774c7ac10f0a91ffa",
         "has_community_visible_stats": true,
-        "playtime_windows_forever": 123032,
+        "playtime_windows_forever": 123033,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 3884,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1795983220,
+        "rtime_last_played": 1796736738,
         "content_descriptorids": [
           2,
           5
@@ -1449,7 +1449,6 @@
       {
         "appid": 381210,
         "name": "Dead by Daylight",
-        "playtime_2weeks": 60,
         "playtime_forever": 4192,
         "img_icon_url": "aa152097a700fd6f4707397ce41794ea30874790",
         "has_community_visible_stats": true,
@@ -4575,7 +4574,7 @@
         "appid": 3557620,
         "name": "Blue Archive",
         "playtime_forever": 1807,
-        "img_icon_url": "4d674fb3da04732a2ede485dd638adcaf2ef48f0",
+        "img_icon_url": "60ec056fcf6bcd2f89f99cac6f28719a2e87ed6a",
         "playtime_windows_forever": 1677,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 130,
@@ -4733,7 +4732,6 @@
       {
         "appid": 4197610,
         "name": "Librarian: Tidy Up the Arcane Library!",
-        "playtime_2weeks": 1,
         "playtime_forever": 1195,
         "img_icon_url": "2ee4f16b8de69873c13c7e3432f126e8bde5f4ad",
         "has_community_visible_stats": true,
@@ -4907,8 +4905,8 @@
       {
         "appid": 227300,
         "name": "Euro Truck Simulator 2",
-        "playtime_2weeks": 831,
-        "playtime_forever": 1477,
+        "playtime_2weeks": 949,
+        "playtime_forever": 1595,
         "img_icon_url": "adc18a4fc9adc0330144b76d61cbda68bb2394a0",
         "has_community_visible_stats": true
       },
@@ -6074,7 +6072,6 @@
       {
         "appid": 219760,
         "name": "Beyond Divinity",
-        "playtime_2weeks": 1,
         "playtime_forever": 1,
         "img_icon_url": "1b292705395f5d11cba06cedbba1a3083e1381d3"
       },
@@ -6601,7 +6598,7 @@
       {
         "appid": 892970,
         "name": "Valheim",
-        "playtime_2weeks": 1601,
+        "playtime_2weeks": 1439,
         "playtime_forever": 21410,
         "img_icon_url": "2f64c9a826e2c6cf3253fea4834c2e612db09143",
         "has_community_visible_stats": true
@@ -6609,7 +6606,6 @@
       {
         "appid": 920490,
         "name": "Driver Booster for Steam",
-        "playtime_2weeks": 2,
         "playtime_forever": 1088,
         "img_icon_url": "94884ac2921d269ded69fe4a9f478c3a85fb45b8"
       },
@@ -6804,7 +6800,8 @@
       {
         "appid": 1623730,
         "name": "Palworld",
-        "playtime_forever": 28021,
+        "playtime_2weeks": 31,
+        "playtime_forever": 28052,
         "img_icon_url": "f5523077a8f4c923c2e8d8c17794b3319035fa73",
         "has_community_visible_stats": true
       },
@@ -6818,7 +6815,8 @@
       {
         "appid": 1676840,
         "name": "For The King II",
-        "playtime_forever": 1328,
+        "playtime_2weeks": 143,
+        "playtime_forever": 1472,
         "img_icon_url": "b332e803c61299c2aa5efdf1883409e0bfafd034",
         "has_community_visible_stats": true
       },
@@ -6950,7 +6948,6 @@
       {
         "appid": 3228590,
         "name": "Deadzone: Rogue",
-        "playtime_2weeks": 40,
         "playtime_forever": 3769,
         "img_icon_url": "ae783ad4b1b248b1f5e1969a54c24ddd15bdc227",
         "has_community_visible_stats": true
@@ -6978,7 +6975,7 @@
       {
         "appid": 3678970,
         "name": "TBH: Task Bar Hero",
-        "playtime_2weeks": 10,
+        "playtime_2weeks": 9,
         "playtime_forever": 79233,
         "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
         "has_community_visible_stats": true
@@ -7007,8 +7004,8 @@
       {
         "appid": 4262460,
         "name": "ROB RUN",
-        "playtime_2weeks": 348,
-        "playtime_forever": 348,
+        "playtime_2weeks": 671,
+        "playtime_forever": 671,
         "img_icon_url": "6925066dc70cf9453455a8c1db9539521a116f63",
         "content_descriptorids": [
           1,
@@ -8639,7 +8636,7 @@
     "227300": {
       "name": "Euro Truck Simulator 2",
       "appid": 227300,
-      "totalHours": 24.616666666666667,
+      "totalHours": 26.583333333333332,
       "owners": [
         "Dudu"
       ],
@@ -8687,7 +8684,7 @@
     "230410": {
       "name": "Warframe",
       "appid": 230410,
-      "totalHours": 2518.2166666666662,
+      "totalHours": 2518.2333333333336,
       "owners": [
         "Lírio",
         "Dudu",
@@ -15429,8 +15426,8 @@
         18,
         62
       ],
-      "price": "R$ 1,74",
-      "priceUSD": 174
+      "price": "R$ 3,49",
+      "priceUSD": 349
     },
     "1407200": {
       "name": "World of Tanks",
@@ -15932,7 +15929,7 @@
     "1623730": {
       "name": "Palworld",
       "appid": 1623730,
-      "totalHours": 688.2333333333333,
+      "totalHours": 688.75,
       "owners": [
         "Lírio",
         "Nino",
@@ -16068,7 +16065,7 @@
     "1676840": {
       "name": "For The King II",
       "appid": 1676840,
-      "totalHours": 22.133333333333333,
+      "totalHours": 24.533333333333335,
       "owners": [
         "Nino"
       ],
@@ -18260,8 +18257,8 @@
         23,
         62
       ],
-      "price": "R$ 18,79",
-      "priceUSD": 1879
+      "price": "R$ 23,49",
+      "priceUSD": 2349
     },
     "4241840": {
       "name": "Sporbs",
@@ -18278,7 +18275,7 @@
     "4262460": {
       "name": "ROB RUN",
       "appid": 4262460,
-      "totalHours": 5.8,
+      "totalHours": 11.183333333333334,
       "owners": [
         "Nino"
       ],
@@ -18376,46 +18373,6 @@
     }
   },
   "players": {
-    "Dudu": {
-      "steamid": "76561198833523657",
-      "communityvisibilitystate": 3,
-      "profilestate": 1,
-      "personaname": "Anatoli",
-      "commentpermission": 1,
-      "profileurl": "https://steamcommunity.com/id/somdemotosserra/",
-      "avatar": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209_full.jpg",
-      "avatarhash": "99a251d72d4d64c8bfb690e2f5a6f3cac20cd209",
-      "lastlogoff": 1796616095,
-      "personastate": 1,
-      "realname": "Eduardo Peralta",
-      "primaryclanid": "103582791429521408",
-      "timecreated": 1525126593,
-      "personastateflags": 0,
-      "gameextrainfo": "Euro Truck Simulator 2",
-      "gameid": "227300",
-      "loccountrycode": "BR",
-      "locstatecode": "27"
-    },
-    "Carrot": {
-      "steamid": "76561199001083134",
-      "communityvisibilitystate": 3,
-      "profilestate": 1,
-      "personaname": "CarrotcakezZ",
-      "profileurl": "https://steamcommunity.com/profiles/76561199001083134/",
-      "avatar": "https://avatars.steamstatic.com/e06a95488a4146582b5f2e95d0e555e891df9778.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/e06a95488a4146582b5f2e95d0e555e891df9778_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/e06a95488a4146582b5f2e95d0e555e891df9778_full.jpg",
-      "avatarhash": "e06a95488a4146582b5f2e95d0e555e891df9778",
-      "lastlogoff": 1796483470,
-      "personastate": 0,
-      "realname": "CarrotcakezZ",
-      "primaryclanid": "103582791429521408",
-      "timecreated": 1572886370,
-      "personastateflags": 0,
-      "loccountrycode": "BR"
-    },
     "Kiri": {
       "steamid": "76561199011715965",
       "communityvisibilitystate": 1,
@@ -18441,12 +18398,30 @@
       "avatarmedium": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_medium.jpg",
       "avatarfull": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_full.jpg",
       "avatarhash": "ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7",
-      "lastlogoff": 1796511156,
+      "lastlogoff": 1796708479,
       "personastate": 1,
       "primaryclanid": "103582791461380450",
       "timecreated": 1413045173,
       "personastateflags": 0,
       "loccountrycode": "TW"
+    },
+    "Carrot": {
+      "steamid": "76561199001083134",
+      "communityvisibilitystate": 3,
+      "profilestate": 1,
+      "personaname": "CarrotcakezZ",
+      "profileurl": "https://steamcommunity.com/profiles/76561199001083134/",
+      "avatar": "https://avatars.steamstatic.com/e06a95488a4146582b5f2e95d0e555e891df9778.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/e06a95488a4146582b5f2e95d0e555e891df9778_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/e06a95488a4146582b5f2e95d0e555e891df9778_full.jpg",
+      "avatarhash": "e06a95488a4146582b5f2e95d0e555e891df9778",
+      "lastlogoff": 1796483470,
+      "personastate": 0,
+      "realname": "CarrotcakezZ",
+      "primaryclanid": "103582791429521408",
+      "timecreated": 1572886370,
+      "personastateflags": 0,
+      "loccountrycode": "BR"
     },
     "Nino": {
       "steamid": "76561198394798327",
@@ -18459,14 +18434,12 @@
       "avatarmedium": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_medium.jpg",
       "avatarfull": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_full.jpg",
       "avatarhash": "234b8ccbb1d4c5e910628a4593f6d5cf491b9efc",
-      "lastlogoff": 1796616007,
-      "personastate": 1,
+      "lastlogoff": 1796696621,
+      "personastate": 3,
       "realname": "Carlos Henrique Moreira",
       "primaryclanid": "103582791429521408",
       "timecreated": 1496527778,
       "personastateflags": 0,
-      "gameextrainfo": "ROB RUN",
-      "gameid": "4262460",
       "loccountrycode": "BR",
       "locstatecode": "15",
       "loccityid": 7726
@@ -18487,6 +18460,26 @@
       "primaryclanid": "103582791429521408",
       "timecreated": 1614905012,
       "personastateflags": 0
+    },
+    "Dudu": {
+      "steamid": "76561198833523657",
+      "communityvisibilitystate": 3,
+      "profilestate": 1,
+      "personaname": "Anatoli",
+      "commentpermission": 1,
+      "profileurl": "https://steamcommunity.com/id/somdemotosserra/",
+      "avatar": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209_full.jpg",
+      "avatarhash": "99a251d72d4d64c8bfb690e2f5a6f3cac20cd209",
+      "lastlogoff": 1796705718,
+      "personastate": 1,
+      "realname": "Eduardo Peralta",
+      "primaryclanid": "103582791429521408",
+      "timecreated": 1525126593,
+      "personastateflags": 0,
+      "loccountrycode": "BR",
+      "locstatecode": "27"
     }
   }
 }
