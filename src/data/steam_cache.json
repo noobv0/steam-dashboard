@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T22:17:05.354Z",
+  "timestamp": "2026-12-11T23:10:04.534Z",
   "data": {
     "Lírio": [
       {
@@ -94,7 +94,7 @@
       },
       {
         "appid": 8870,
-        "name": "BioShock Infinite",
+        "name": "BioShock Infinite: Legacy Edition",
         "playtime_forever": 0,
         "img_icon_url": "4ebaf5f9ee74f50152f7ff361debef7553fa0e4e",
         "has_community_visible_stats": true,
@@ -520,15 +520,15 @@
       {
         "appid": 230410,
         "name": "Warframe",
-        "playtime_2weeks": 170,
-        "playtime_forever": 131989,
+        "playtime_2weeks": 369,
+        "playtime_forever": 132188,
         "img_icon_url": "22064646470f4c53388ba87774c7ac10f0a91ffa",
         "has_community_visible_stats": true,
-        "playtime_windows_forever": 123131,
+        "playtime_windows_forever": 123330,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 3884,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1796939828,
+        "rtime_last_played": 1796951811,
         "content_descriptorids": [
           2,
           5
@@ -1320,7 +1320,6 @@
       {
         "appid": 356190,
         "name": "Middle-earth™: Shadow of War™",
-        "playtime_2weeks": 541,
         "playtime_forever": 880,
         "img_icon_url": "316c479e5d51d21e15eb8f82338fce82c42c4115",
         "has_community_visible_stats": true,
@@ -1599,7 +1598,7 @@
       },
       {
         "appid": 409710,
-        "name": "BioShock Remastered",
+        "name": "BioShock: Legacy Edition",
         "playtime_forever": 0,
         "img_icon_url": "eb72262cd3ccc3219dd76392be3b60a4b6cbfd38",
         "has_community_visible_stats": true,
@@ -1612,7 +1611,7 @@
       },
       {
         "appid": 409720,
-        "name": "BioShock 2 Remastered",
+        "name": "BioShock 2: Legacy Edition",
         "playtime_forever": 0,
         "img_icon_url": "97527a02b36f8ac4aba21005c2d953cc908a08e1",
         "has_community_visible_stats": true,
@@ -1690,14 +1689,15 @@
       {
         "appid": 431960,
         "name": "Wallpaper Engine",
-        "playtime_forever": 47945,
+        "playtime_2weeks": 13,
+        "playtime_forever": 47959,
         "img_icon_url": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d",
         "has_community_visible_stats": true,
-        "playtime_windows_forever": 47945,
+        "playtime_windows_forever": 47959,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 0,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1795565728,
+        "rtime_last_played": 1797020094,
         "playtime_disconnected": 0
       },
       {
@@ -2189,7 +2189,7 @@
       {
         "appid": 582010,
         "name": "Monster Hunter: World",
-        "playtime_2weeks": 265,
+        "playtime_2weeks": 186,
         "playtime_forever": 12599,
         "img_icon_url": "6ec147f2d423f435e15eb79b3d82f771913de634",
         "has_community_visible_stats": true,
@@ -2890,15 +2890,15 @@
       {
         "appid": 960090,
         "name": "Bloons TD 6",
-        "playtime_2weeks": 267,
-        "playtime_forever": 19898,
+        "playtime_2weeks": 299,
+        "playtime_forever": 19930,
         "img_icon_url": "76d8b4bada83faacd7e9dc5af4e9f5eed7b511f6",
         "has_community_visible_stats": true,
-        "playtime_windows_forever": 19644,
+        "playtime_windows_forever": 19676,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 254,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1796862797,
+        "rtime_last_played": 1797028550,
         "playtime_disconnected": 0
       },
       {
@@ -3952,7 +3952,7 @@
       {
         "appid": 1812620,
         "name": "DSX",
-        "playtime_2weeks": 3341,
+        "playtime_2weeks": 1848,
         "playtime_forever": 20386,
         "img_icon_url": "a4960d1d3f5edd6963a7a34df26732626ac504cc",
         "has_community_visible_stats": true,
@@ -4278,6 +4278,7 @@
         "name": "Path of Exile 2",
         "playtime_forever": 40,
         "img_icon_url": "fa8ff2005f65d0cbc7403a5b18ca77c0bbc9d05a",
+        "has_community_visible_stats": true,
         "playtime_windows_forever": 40,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 0,
@@ -4877,7 +4878,7 @@
         "appid": 108600,
         "name": "Project Zomboid",
         "playtime_2weeks": 908,
-        "playtime_forever": 26440,
+        "playtime_forever": 26444,
         "img_icon_url": "2bd4642ae337e378e7b04a19d19683425c5f81a4",
         "content_descriptorids": [
           2,
@@ -6621,7 +6622,7 @@
       {
         "appid": 892970,
         "name": "Valheim",
-        "playtime_2weeks": 1227,
+        "playtime_2weeks": 829,
         "playtime_forever": 21410,
         "img_icon_url": "2f64c9a826e2c6cf3253fea4834c2e612db09143",
         "has_community_visible_stats": true
@@ -6918,6 +6919,7 @@
         "name": "Path of Exile 2",
         "playtime_forever": 2937,
         "img_icon_url": "fa8ff2005f65d0cbc7403a5b18ca77c0bbc9d05a",
+        "has_community_visible_stats": true,
         "content_descriptorids": [
           1,
           2,
@@ -7770,7 +7772,7 @@
       "priceUSD": 0
     },
     "8870": {
-      "name": "BioShock Infinite",
+      "name": "BioShock Infinite: Legacy Edition",
       "appid": 8870,
       "totalHours": 0,
       "owners": [
@@ -7873,8 +7875,8 @@
         23,
         62
       ],
-      "price": "R$ 5,24",
-      "priceUSD": 524
+      "price": "R$ 34,99",
+      "priceUSD": 3499
     },
     "20920": {
       "name": "The Witcher 2: Assassins of Kings Enhanced Edition",
@@ -7902,8 +7904,8 @@
         25,
         62
       ],
-      "price": "R$ 8,99",
-      "priceUSD": 899
+      "price": "R$ 59,99",
+      "priceUSD": 5999
     },
     "21000": {
       "name": "LEGO® Batman™: The Videogame",
@@ -8111,7 +8113,7 @@
     "108600": {
       "name": "Project Zomboid",
       "appid": 108600,
-      "totalHours": 503.40000000000003,
+      "totalHours": 503.4666666666667,
       "owners": [
         "Dudu",
         "Nino"
@@ -8719,7 +8721,7 @@
     "230410": {
       "name": "Warframe",
       "appid": 230410,
-      "totalHours": 2519.866666666667,
+      "totalHours": 2523.1833333333334,
       "owners": [
         "Lírio",
         "Dudu",
@@ -9906,8 +9908,8 @@
         61,
         62
       ],
-      "price": "R$ 63,99",
-      "priceUSD": 6399
+      "price": "R$ 159,99",
+      "priceUSD": 15999
     },
     "297130": {
       "name": "Titan Souls",
@@ -11073,7 +11075,7 @@
       "priceUSD": 0
     },
     "409710": {
-      "name": "BioShock Remastered",
+      "name": "BioShock: Legacy Edition",
       "appid": 409710,
       "totalHours": 0,
       "owners": [
@@ -11085,7 +11087,7 @@
       "priceUSD": 0
     },
     "409720": {
-      "name": "BioShock 2 Remastered",
+      "name": "BioShock 2: Legacy Edition",
       "appid": 409720,
       "totalHours": 0,
       "owners": [
@@ -11212,7 +11214,7 @@
     "431960": {
       "name": "Wallpaper Engine",
       "appid": 431960,
-      "totalHours": 902.8833333333333,
+      "totalHours": 903.1166666666667,
       "owners": [
         "Lírio",
         "Dudu",
@@ -11884,7 +11886,7 @@
         62
       ],
       "price": "Grátis",
-      "priceUSD": 899
+      "priceUSD": 5999
     },
     "524220": {
       "name": "NieR:Automata™",
@@ -12144,8 +12146,8 @@
         25,
         62
       ],
-      "price": "R$ 7,99",
-      "priceUSD": 799
+      "price": "R$ 5,99",
+      "priceUSD": 599
     },
     "563560": {
       "name": "Alien Swarm: Reactive Drop",
@@ -12770,8 +12772,8 @@
         42,
         62
       ],
-      "price": "R$ 29,99",
-      "priceUSD": 2999
+      "price": "R$ 119,99",
+      "priceUSD": 11999
     },
     "635850": {
       "name": "Sentience: The Android's Tale",
@@ -13935,7 +13937,7 @@
     "960090": {
       "name": "Bloons TD 6",
       "appid": 960090,
-      "totalHours": 431.01666666666665,
+      "totalHours": 431.55,
       "owners": [
         "Lírio",
         "Dudu"
@@ -14522,8 +14524,8 @@
         61,
         62
       ],
-      "price": "R$ 59,97",
-      "priceUSD": 5997
+      "price": "R$ 199,90",
+      "priceUSD": 19990
     },
     "1094710": {
       "name": "Royal Crown",
@@ -18421,27 +18423,6 @@
     }
   },
   "players": {
-    "Nino": {
-      "steamid": "76561198394798327",
-      "communityvisibilitystate": 3,
-      "profilestate": 1,
-      "personaname": "Nino",
-      "commentpermission": 1,
-      "profileurl": "https://steamcommunity.com/profiles/76561198394798327/",
-      "avatar": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_full.jpg",
-      "avatarhash": "234b8ccbb1d4c5e910628a4593f6d5cf491b9efc",
-      "lastlogoff": 1796877477,
-      "personastate": 3,
-      "realname": "Carlos Henrique Moreira",
-      "primaryclanid": "103582791429521408",
-      "timecreated": 1496527778,
-      "personastateflags": 0,
-      "loccountrycode": "BR",
-      "locstatecode": "15",
-      "loccityid": 7726
-    },
     "Kiri": {
       "steamid": "76561199011715965",
       "communityvisibilitystate": 1,
@@ -18473,46 +18454,6 @@
       "timecreated": 1614905012,
       "personastateflags": 0
     },
-    "Lírio": {
-      "steamid": "76561198158302059",
-      "communityvisibilitystate": 3,
-      "profilestate": 1,
-      "personaname": "guitarhero",
-      "commentpermission": 1,
-      "profileurl": "https://steamcommunity.com/id/jitayingxiong/",
-      "avatar": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_full.jpg",
-      "avatarhash": "ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7",
-      "lastlogoff": 1796876880,
-      "personastate": 1,
-      "primaryclanid": "103582791461380450",
-      "timecreated": 1413045173,
-      "personastateflags": 0,
-      "gameextrainfo": "Warframe",
-      "gameid": "230410",
-      "loccountrycode": "TW"
-    },
-    "Dudu": {
-      "steamid": "76561198833523657",
-      "communityvisibilitystate": 3,
-      "profilestate": 1,
-      "personaname": "Anatoli",
-      "commentpermission": 1,
-      "profileurl": "https://steamcommunity.com/id/somdemotosserra/",
-      "avatar": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209_full.jpg",
-      "avatarhash": "99a251d72d4d64c8bfb690e2f5a6f3cac20cd209",
-      "lastlogoff": 1796939275,
-      "personastate": 0,
-      "realname": "Eduardo Peralta",
-      "primaryclanid": "103582791429521408",
-      "timecreated": 1525126593,
-      "personastateflags": 0,
-      "loccountrycode": "BR",
-      "locstatecode": "27"
-    },
     "Carrot": {
       "steamid": "76561199001083134",
       "communityvisibilitystate": 3,
@@ -18530,6 +18471,65 @@
       "timecreated": 1572886370,
       "personastateflags": 0,
       "loccountrycode": "BR"
+    },
+    "Dudu": {
+      "steamid": "76561198833523657",
+      "communityvisibilitystate": 3,
+      "profilestate": 1,
+      "personaname": "Anatoli",
+      "commentpermission": 1,
+      "profileurl": "https://steamcommunity.com/id/somdemotosserra/",
+      "avatar": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209_full.jpg",
+      "avatarhash": "99a251d72d4d64c8bfb690e2f5a6f3cac20cd209",
+      "lastlogoff": 1797022475,
+      "personastate": 0,
+      "realname": "Eduardo Peralta",
+      "primaryclanid": "103582791429521408",
+      "timecreated": 1525126593,
+      "personastateflags": 0,
+      "loccountrycode": "BR",
+      "locstatecode": "27"
+    },
+    "Lírio": {
+      "steamid": "76561198158302059",
+      "communityvisibilitystate": 3,
+      "profilestate": 1,
+      "personaname": "guitarhero",
+      "commentpermission": 1,
+      "profileurl": "https://steamcommunity.com/id/jitayingxiong/",
+      "avatar": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_full.jpg",
+      "avatarhash": "ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7",
+      "lastlogoff": 1797001040,
+      "personastate": 1,
+      "primaryclanid": "103582791461380450",
+      "timecreated": 1413045173,
+      "personastateflags": 0,
+      "loccountrycode": "TW"
+    },
+    "Nino": {
+      "steamid": "76561198394798327",
+      "communityvisibilitystate": 3,
+      "profilestate": 1,
+      "personaname": "Nino",
+      "commentpermission": 1,
+      "profileurl": "https://steamcommunity.com/profiles/76561198394798327/",
+      "avatar": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_full.jpg",
+      "avatarhash": "234b8ccbb1d4c5e910628a4593f6d5cf491b9efc",
+      "lastlogoff": 1796959036,
+      "personastate": 4,
+      "realname": "Carlos Henrique Moreira",
+      "primaryclanid": "103582791429521408",
+      "timecreated": 1496527778,
+      "personastateflags": 0,
+      "loccountrycode": "BR",
+      "locstatecode": "15",
+      "loccityid": 7726
     }
   }
 }
