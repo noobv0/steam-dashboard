@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T12:44:57.973Z",
+  "timestamp": "2026-12-18T12:20:10.851Z",
   "data": {
     "Lírio": [
       {
@@ -520,15 +520,15 @@
       {
         "appid": 230410,
         "name": "Warframe",
-        "playtime_2weeks": 392,
-        "playtime_forever": 132282,
+        "playtime_2weeks": 544,
+        "playtime_forever": 132434,
         "img_icon_url": "22064646470f4c53388ba87774c7ac10f0a91ffa",
         "has_community_visible_stats": true,
-        "playtime_windows_forever": 123424,
+        "playtime_windows_forever": 123576,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 3884,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1797477729,
+        "rtime_last_played": 1797547864,
         "content_descriptorids": [
           2,
           5
@@ -2890,15 +2890,15 @@
       {
         "appid": 960090,
         "name": "Bloons TD 6",
-        "playtime_2weeks": 407,
-        "playtime_forever": 20038,
+        "playtime_2weeks": 298,
+        "playtime_forever": 20040,
         "img_icon_url": "76d8b4bada83faacd7e9dc5af4e9f5eed7b511f6",
         "has_community_visible_stats": true,
-        "playtime_windows_forever": 19784,
+        "playtime_windows_forever": 19785,
         "playtime_mac_forever": 0,
         "playtime_linux_forever": 254,
         "playtime_deck_forever": 0,
-        "rtime_last_played": 1797183715,
+        "rtime_last_played": 1797543565,
         "playtime_disconnected": 0
       },
       {
@@ -3275,7 +3275,6 @@
       {
         "appid": 1172470,
         "name": "Apex Legends",
-        "playtime_2weeks": 62,
         "playtime_forever": 10716,
         "img_icon_url": "8986dd626da56db5f3fe09bc1b8871739de8b00d",
         "has_community_visible_stats": true,
@@ -4945,7 +4944,7 @@
       {
         "appid": 227300,
         "name": "Euro Truck Simulator 2",
-        "playtime_2weeks": 465,
+        "playtime_2weeks": 265,
         "playtime_forever": 1595,
         "img_icon_url": "adc18a4fc9adc0330144b76d61cbda68bb2394a0",
         "has_community_visible_stats": true
@@ -5515,8 +5514,8 @@
       {
         "appid": 1422450,
         "name": "Deadlock",
-        "playtime_2weeks": 141,
-        "playtime_forever": 639,
+        "playtime_2weeks": 287,
+        "playtime_forever": 785,
         "img_icon_url": "f6da1420a173324d49bcd470fa3eee781ad0fa5e"
       },
       {
@@ -7019,8 +7018,8 @@
       {
         "appid": 3678970,
         "name": "TBH: Task Bar Hero",
-        "playtime_2weeks": 9,
-        "playtime_forever": 79234,
+        "playtime_2weeks": 54,
+        "playtime_forever": 79279,
         "img_icon_url": "293a05477b85149969a15de321eb0ed066187f51",
         "has_community_visible_stats": true
       },
@@ -7047,7 +7046,7 @@
       {
         "appid": 4262460,
         "name": "ROB RUN",
-        "playtime_2weeks": 510,
+        "playtime_2weeks": 382,
         "playtime_forever": 671,
         "img_icon_url": "6925066dc70cf9453455a8c1db9539521a116f63",
         "content_descriptorids": [
@@ -7411,8 +7410,8 @@
         62,
         63
       ],
-      "price": "R$ 33,99",
-      "priceUSD": 3399
+      "price": "R$ 6,79",
+      "priceUSD": 679
     },
     "320": {
       "name": "Half-Life 2: Deathmatch",
@@ -7470,8 +7469,8 @@
         42,
         62
       ],
-      "price": "R$ 33,99",
-      "priceUSD": 3399
+      "price": "R$ 6,79",
+      "priceUSD": 679
     },
     "440": {
       "name": "Team Fortress 2",
@@ -7539,8 +7538,8 @@
         43,
         62
       ],
-      "price": "R$ 33,99",
-      "priceUSD": 3399
+      "price": "R$ 6,79",
+      "priceUSD": 679
     },
     "550": {
       "name": "Left 4 Dead 2",
@@ -7587,8 +7586,8 @@
         62,
         63
       ],
-      "price": "R$ 33,99",
-      "priceUSD": 3399
+      "price": "R$ 6,79",
+      "priceUSD": 679
     },
     "620": {
       "name": "Portal 2",
@@ -7632,8 +7631,8 @@
         44,
         62
       ],
-      "price": "R$ 33,99",
-      "priceUSD": 3399
+      "price": "R$ 6,79",
+      "priceUSD": 679
     },
     "730": {
       "name": "Counter-Strike 2",
@@ -7724,8 +7723,8 @@
         42,
         62
       ],
-      "price": "R$ 25,99",
-      "priceUSD": 2599
+      "price": "R$ 12,99",
+      "priceUSD": 1299
     },
     "6100": {
       "name": "Eets",
@@ -7851,8 +7850,8 @@
         29,
         62
       ],
-      "price": "R$ 59,00",
-      "priceUSD": 5900
+      "price": "R$ 14,75",
+      "priceUSD": 1475
     },
     "17410": {
       "name": "Mirror's Edge",
@@ -7869,8 +7868,8 @@
         43,
         62
       ],
-      "price": "R$ 109,00",
-      "priceUSD": 10900
+      "price": "R$ 38,15",
+      "priceUSD": 3815
     },
     "20900": {
       "name": "The Witcher: Enhanced Edition",
@@ -7894,8 +7893,8 @@
         23,
         62
       ],
-      "price": "R$ 34,99",
-      "priceUSD": 3499
+      "price": "R$ 5,24",
+      "priceUSD": 524
     },
     "20920": {
       "name": "The Witcher 2: Assassins of Kings Enhanced Edition",
@@ -7923,8 +7922,8 @@
         25,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 8,99",
+      "priceUSD": 899
     },
     "21000": {
       "name": "LEGO® Batman™: The Videogame",
@@ -7946,8 +7945,8 @@
         44,
         62
       ],
-      "price": "R$ 89,99",
-      "priceUSD": 8999
+      "price": "R$ 13,49",
+      "priceUSD": 1349
     },
     "21690": {
       "name": "Resident Evil 5",
@@ -7992,8 +7991,8 @@
         44,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 17,99",
+      "priceUSD": 1799
     },
     "40800": {
       "name": "Super Meat Boy",
@@ -8015,8 +8014,8 @@
         43,
         62
       ],
-      "price": "R$ 24,99",
-      "priceUSD": 2499
+      "price": "R$ 1,99",
+      "priceUSD": 199
     },
     "42910": {
       "name": "Magicka",
@@ -8042,8 +8041,8 @@
         44,
         62
       ],
-      "price": "R$ 35,99",
-      "priceUSD": 3599
+      "price": "R$ 8,99",
+      "priceUSD": 899
     },
     "43160": {
       "name": "Metro: Last Light Complete Edition",
@@ -8094,8 +8093,8 @@
         44,
         62
       ],
-      "price": "R$ 23,99",
-      "priceUSD": 2399
+      "price": "R$ 4,79",
+      "priceUSD": 479
     },
     "105600": {
       "name": "Terraria",
@@ -8126,8 +8125,8 @@
         43,
         62
       ],
-      "price": "R$ 32,99",
-      "priceUSD": 3299
+      "price": "R$ 16,49",
+      "priceUSD": 1649
     },
     "108600": {
       "name": "Project Zomboid",
@@ -8154,8 +8153,8 @@
         44,
         62
       ],
-      "price": "R$ 83,99",
-      "priceUSD": 8399
+      "price": "R$ 56,27",
+      "priceUSD": 5627
     },
     "108710": {
       "name": "Alan Wake",
@@ -8305,8 +8304,8 @@
         44,
         62
       ],
-      "price": "R$ 24,99",
-      "priceUSD": 2499
+      "price": "R$ 7,49",
+      "priceUSD": 749
     },
     "204450": {
       "name": "Call of Juarez Gunslinger",
@@ -8354,8 +8353,8 @@
         44,
         62
       ],
-      "price": "R$ 46,99",
-      "priceUSD": 4699
+      "price": "R$ 9,39",
+      "priceUSD": 939
     },
     "211820": {
       "name": "Starbound",
@@ -8379,8 +8378,8 @@
         30,
         62
       ],
-      "price": "R$ 53,49",
-      "priceUSD": 5349
+      "price": "R$ 21,39",
+      "priceUSD": 2139
     },
     "212630": {
       "name": "Tom Clancy's Ghost Recon Future Soldier",
@@ -8439,8 +8438,8 @@
         43,
         62
       ],
-      "price": "R$ 89,99",
-      "priceUSD": 8999
+      "price": "R$ 22,49",
+      "priceUSD": 2249
     },
     "214170": {
       "name": "Divine Divinity",
@@ -8525,8 +8524,8 @@
         43,
         62
       ],
-      "price": "R$ 29,99",
-      "priceUSD": 2999
+      "price": "R$ 2,99",
+      "priceUSD": 299
     },
     "218680": {
       "name": "Scribblenauts Unlimited",
@@ -8544,8 +8543,8 @@
         23,
         62
       ],
-      "price": "R$ 89,99",
-      "priceUSD": 8999
+      "price": "R$ 8,99",
+      "priceUSD": 899
     },
     "219740": {
       "name": "Don't Starve",
@@ -8566,8 +8565,8 @@
         43,
         62
       ],
-      "price": "R$ 20,69",
-      "priceUSD": 2069
+      "price": "R$ 5,17",
+      "priceUSD": 517
     },
     "219760": {
       "name": "Beyond Divinity",
@@ -8581,8 +8580,8 @@
         2,
         62
       ],
-      "price": "R$ 11,99",
-      "priceUSD": 1199
+      "price": "R$ 1,79",
+      "priceUSD": 179
     },
     "220240": {
       "name": "Far Cry® 3",
@@ -8599,8 +8598,8 @@
         22,
         18
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 11,99",
+      "priceUSD": 1199
     },
     "221040": {
       "name": "Resident Evil 6",
@@ -8722,8 +8721,8 @@
         44,
         62
       ],
-      "price": "R$ 66,99",
-      "priceUSD": 6699
+      "price": "R$ 16,74",
+      "priceUSD": 1674
     },
     "230230": {
       "name": "Divinity: Original Sin (Classic)",
@@ -8740,7 +8739,7 @@
     "230410": {
       "name": "Warframe",
       "appid": 230410,
-      "totalHours": 2524.75,
+      "totalHours": 2527.283333333333,
       "owners": [
         "Lírio",
         "Dudu",
@@ -8791,8 +8790,8 @@
         30,
         62
       ],
-      "price": "R$ 16,99",
-      "priceUSD": 1699
+      "price": "R$ 3,39",
+      "priceUSD": 339
     },
     "235900": {
       "name": "RPG Maker XP",
@@ -8888,8 +8887,8 @@
         43,
         62
       ],
-      "price": "R$ 88,99",
-      "priceUSD": 8899
+      "price": "R$ 11,56",
+      "priceUSD": 1156
     },
     "238320": {
       "name": "Outlast",
@@ -8926,8 +8925,8 @@
         44,
         62
       ],
-      "price": "R$ 53,99",
-      "priceUSD": 5399
+      "price": "R$ 13,49",
+      "priceUSD": 1349
     },
     "238460": {
       "name": "BattleBlock Theater",
@@ -8967,8 +8966,8 @@
         44,
         62
       ],
-      "price": "R$ 27,99",
-      "priceUSD": 2799
+      "price": "R$ 8,39",
+      "priceUSD": 839
     },
     "238960": {
       "name": "Path of Exile",
@@ -9019,8 +9018,8 @@
         42,
         62
       ],
-      "price": "R$ 32,99",
-      "priceUSD": 3299
+      "price": "R$ 16,49",
+      "priceUSD": 1649
     },
     "239140": {
       "name": "Dying Light",
@@ -9072,8 +9071,8 @@
         42,
         62
       ],
-      "price": "R$ 29,99",
-      "priceUSD": 2999
+      "price": "R$ 11,99",
+      "priceUSD": 1199
     },
     "241930": {
       "name": "Middle-earth™: Shadow of Mordor™",
@@ -9091,8 +9090,8 @@
         23,
         62
       ],
-      "price": "R$ 89,99",
-      "priceUSD": 8999
+      "price": "R$ 17,99",
+      "priceUSD": 1799
     },
     "242700": {
       "name": "Injustice: Gods Among Us Ultimate Edition",
@@ -9113,8 +9112,8 @@
         43,
         62
       ],
-      "price": "R$ 89,99",
-      "priceUSD": 8999
+      "price": "R$ 13,49",
+      "priceUSD": 1349
     },
     "242760": {
       "name": "The Forest",
@@ -9136,8 +9135,8 @@
         23,
         62
       ],
-      "price": "R$ 37,99",
-      "priceUSD": 3799
+      "price": "R$ 7,21",
+      "priceUSD": 721
     },
     "243870": {
       "name": "Tom Clancy's Ghost Recon Phantoms - NA",
@@ -9175,8 +9174,8 @@
         17,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 14,99",
+      "priceUSD": 1499
     },
     "246620": {
       "name": "Plague Inc: Evolved",
@@ -9211,8 +9210,8 @@
         42,
         62
       ],
-      "price": "R$ 46,99",
-      "priceUSD": 4699
+      "price": "R$ 9,39",
+      "priceUSD": 939
     },
     "246900": {
       "name": "Viscera Cleanup Detail",
@@ -9239,8 +9238,8 @@
         44,
         62
       ],
-      "price": "R$ 41,99",
-      "priceUSD": 4199
+      "price": "R$ 12,59",
+      "priceUSD": 1259
     },
     "247120": {
       "name": "Portal 2 Sixense Perceptual Pack",
@@ -9277,8 +9276,8 @@
         23,
         62
       ],
-      "price": "R$ 35,99",
-      "priceUSD": 3599
+      "price": "R$ 8,99",
+      "priceUSD": 899
     },
     "249130": {
       "name": "LEGO® MARVEL Super Heroes",
@@ -9301,8 +9300,8 @@
         44,
         62
       ],
-      "price": "R$ 36,99",
-      "priceUSD": 3699
+      "price": "R$ 7,39",
+      "priceUSD": 739
     },
     "249870": {
       "name": "Scribblenauts Unmasked",
@@ -9336,8 +9335,8 @@
         44,
         62
       ],
-      "price": "R$ 27,99",
-      "priceUSD": 2799
+      "price": "R$ 9,23",
+      "priceUSD": 923
     },
     "251570": {
       "name": "7 Days to Die",
@@ -9499,8 +9498,8 @@
         43,
         62
       ],
-      "price": "R$ 124,50",
-      "priceUSD": 12450
+      "price": "R$ 31,12",
+      "priceUSD": 3112
     },
     "265210": {
       "name": "Viscera Cleanup Detail: Santa's Rampage",
@@ -9538,8 +9537,8 @@
         44,
         62
       ],
-      "price": "R$ 36,99",
-      "priceUSD": 3699
+      "price": "R$ 25,89",
+      "priceUSD": 2589
     },
     "269210": {
       "name": "Hero Siege",
@@ -9566,8 +9565,8 @@
         43,
         44
       ],
-      "price": "R$ 26,49",
-      "priceUSD": 2649
+      "price": "R$ 13,24",
+      "priceUSD": 1324
     },
     "271590": {
       "name": "Grand Theft Auto V Legacy",
@@ -9623,8 +9622,8 @@
         44,
         62
       ],
-      "price": "R$ 46,99",
-      "priceUSD": 4699
+      "price": "R$ 9,39",
+      "priceUSD": 939
     },
     "275850": {
       "name": "No Man's Sky",
@@ -9667,8 +9666,8 @@
         43,
         62
       ],
-      "price": "R$ 63,99",
-      "priceUSD": 6399
+      "price": "R$ 12,79",
+      "priceUSD": 1279
     },
     "280790": {
       "name": "Creativerse",
@@ -9691,8 +9690,8 @@
         30,
         62
       ],
-      "price": "R$ 49,99",
-      "priceUSD": 4999
+      "price": "R$ 19,99",
+      "priceUSD": 1999
     },
     "282800": {
       "name": "100% Orange Juice",
@@ -9725,8 +9724,8 @@
         25,
         62
       ],
-      "price": "R$ 23,50",
-      "priceUSD": 2350
+      "price": "R$ 3,52",
+      "priceUSD": 352
     },
     "285900": {
       "name": "Gang Beasts",
@@ -9750,8 +9749,8 @@
         44,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 23,99",
+      "priceUSD": 2399
     },
     "285920": {
       "name": "TerraTech",
@@ -9774,8 +9773,8 @@
         18,
         62
       ],
-      "price": "R$ 47,49",
-      "priceUSD": 4749
+      "price": "R$ 9,49",
+      "priceUSD": 949
     },
     "286690": {
       "name": "Metro 2033 Redux",
@@ -9848,8 +9847,8 @@
         44,
         62
       ],
-      "price": "R$ 129,00",
-      "priceUSD": 12900
+      "price": "R$ 12,90",
+      "priceUSD": 1290
     },
     "289650": {
       "name": "Assassin's Creed Unity",
@@ -9946,8 +9945,8 @@
         61,
         62
       ],
-      "price": "R$ 159,99",
-      "priceUSD": 15999
+      "price": "R$ 63,99",
+      "priceUSD": 6399
     },
     "297130": {
       "name": "Titan Souls",
@@ -9964,8 +9963,8 @@
         43,
         62
       ],
-      "price": "R$ 46,99",
-      "priceUSD": 4699
+      "price": "R$ 4,69",
+      "priceUSD": 469
     },
     "298110": {
       "name": "Far Cry 4",
@@ -9996,8 +9995,8 @@
         25,
         62
       ],
-      "price": "R$ 45,99",
-      "priceUSD": 4599
+      "price": "R$ 9,49",
+      "priceUSD": 949
     },
     "301520": {
       "name": "Robocraft",
@@ -10081,8 +10080,8 @@
         57,
         58
       ],
-      "price": "R$ 129,99",
-      "priceUSD": 12999
+      "price": "R$ 19,49",
+      "priceUSD": 1949
     },
     "304930": {
       "name": "Unturned",
@@ -10152,8 +10151,8 @@
         61,
         62
       ],
-      "price": "R$ 61,50",
-      "priceUSD": 6150
+      "price": "R$ 15,37",
+      "priceUSD": 1537
     },
     "308600": {
       "name": "Skillshot City",
@@ -10202,8 +10201,8 @@
         44,
         62
       ],
-      "price": "R$ 46,99",
-      "priceUSD": 4699
+      "price": "R$ 9,39",
+      "priceUSD": 939
     },
     "312520": {
       "name": "Rain World",
@@ -10305,8 +10304,8 @@
         43,
         62
       ],
-      "price": "R$ 27,99",
-      "priceUSD": 2799
+      "price": "R$ 9,23",
+      "priceUSD": 923
     },
     "323370": {
       "name": "TERA",
@@ -10482,8 +10481,8 @@
         42,
         62
       ],
-      "price": "R$ 46,99",
-      "priceUSD": 4699
+      "price": "R$ 31,01",
+      "priceUSD": 3101
     },
     "346900": {
       "name": "AdVenture Capitalist",
@@ -10520,8 +10519,8 @@
         23,
         62
       ],
-      "price": "R$ 229,99",
-      "priceUSD": 22999
+      "price": "R$ 22,99",
+      "priceUSD": 2299
     },
     "356570": {
       "name": "Party Hard",
@@ -10545,8 +10544,8 @@
         44,
         62
       ],
-      "price": "R$ 32,99",
-      "priceUSD": 3299
+      "price": "R$ 6,59",
+      "priceUSD": 659
     },
     "359550": {
       "name": "Tom Clancy's Rainbow Six Siege",
@@ -10700,8 +10699,8 @@
         43,
         62
       ],
-      "price": "R$ 46,99",
-      "priceUSD": 4699
+      "price": "R$ 23,49",
+      "priceUSD": 2349
     },
     "367540": {
       "name": "Starbound - Unstable",
@@ -10741,8 +10740,8 @@
         29,
         18
       ],
-      "price": "R$ 149,99",
-      "priceUSD": 14999
+      "price": "R$ 37,49",
+      "priceUSD": 3749
     },
     "371970": {
       "name": "Barony",
@@ -10798,8 +10797,8 @@
         44,
         62
       ],
-      "price": "R$ 72,99",
-      "priceUSD": 7299
+      "price": "R$ 7,29",
+      "priceUSD": 729
     },
     "374040": {
       "name": "Portal Knights",
@@ -10822,8 +10821,8 @@
         44,
         62
       ],
-      "price": "R$ 36,99",
-      "priceUSD": 3699
+      "price": "R$ 5,54",
+      "priceUSD": 554
     },
     "375230": {
       "name": "Warhammer 40,000: Eternal Crusade",
@@ -10982,8 +10981,8 @@
         44,
         62
       ],
-      "price": "R$ 44,99",
-      "priceUSD": 4499
+      "price": "R$ 15,74",
+      "priceUSD": 1574
     },
     "391540": {
       "name": "Undertale",
@@ -11020,8 +11019,8 @@
         23,
         62
       ],
-      "price": "R$ 32,99",
-      "priceUSD": 3299
+      "price": "R$ 6,59",
+      "priceUSD": 659
     },
     "397080": {
       "name": "Magicka 2: Spell Balance Beta",
@@ -11087,8 +11086,8 @@
         23,
         62
       ],
-      "price": "R$ 6,99",
-      "priceUSD": 699
+      "price": "R$ 6,29",
+      "priceUSD": 629
     },
     "407530": {
       "name": "ARK: Survival Of The Fittest",
@@ -11177,8 +11176,8 @@
         44,
         62
       ],
-      "price": "R$ 24,99",
-      "priceUSD": 2499
+      "price": "R$ 14,99",
+      "priceUSD": 1499
     },
     "414530": {
       "name": "Skyforge",
@@ -11267,8 +11266,8 @@
         17,
         61
       ],
-      "price": "R$ 19,49",
-      "priceUSD": 1949
+      "price": "R$ 15,59",
+      "priceUSD": 1559
     },
     "433340": {
       "name": "Slime Rancher",
@@ -11290,8 +11289,8 @@
         43,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 5,99",
+      "priceUSD": 599
     },
     "435150": {
       "name": "Divinity: Original Sin 2",
@@ -11323,8 +11322,8 @@
         44,
         62
       ],
-      "price": "R$ 90,99",
-      "priceUSD": 9099
+      "price": "R$ 22,74",
+      "priceUSD": 2274
     },
     "436180": {
       "name": "Spacelords",
@@ -11499,8 +11498,8 @@
         44,
         62
       ],
-      "price": "R$ 30,99",
-      "priceUSD": 3099
+      "price": "R$ 9,29",
+      "priceUSD": 929
     },
     "447700": {
       "name": "Crystal Crisis",
@@ -11556,8 +11555,8 @@
         29,
         62
       ],
-      "price": "R$ 45,99",
-      "priceUSD": 4599
+      "price": "R$ 13,79",
+      "priceUSD": 1379
     },
     "460790": {
       "name": "Bayonetta",
@@ -11578,8 +11577,8 @@
         43,
         62
       ],
-      "price": "R$ 89,50",
-      "priceUSD": 8950
+      "price": "R$ 26,85",
+      "priceUSD": 2685
     },
     "460930": {
       "name": "Tom Clancy's Ghost Recon® Wildlands",
@@ -11713,8 +11712,8 @@
         17,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 11,99",
+      "priceUSD": 1199
     },
     "473690": {
       "name": "Absolver",
@@ -11736,8 +11735,8 @@
         43,
         62
       ],
-      "price": "R$ 88,99",
-      "priceUSD": 8899
+      "price": "R$ 8,89",
+      "priceUSD": 889
     },
     "489520": {
       "name": "Minion Masters",
@@ -11800,8 +11799,8 @@
         42,
         62
       ],
-      "price": "R$ 149,00",
-      "priceUSD": 14900
+      "price": "R$ 29,80",
+      "priceUSD": 2980
     },
     "493520": {
       "name": "GTFO",
@@ -11843,8 +11842,8 @@
         43,
         62
       ],
-      "price": "R$ 46,99",
-      "priceUSD": 4699
+      "price": "R$ 4,69",
+      "priceUSD": 469
     },
     "503560": {
       "name": "911 Operator",
@@ -11909,8 +11908,8 @@
         23,
         62
       ],
-      "price": "Grátis",
-      "priceUSD": 5999
+      "price": "R$ 8,99",
+      "priceUSD": 899
     },
     "524220": {
       "name": "NieR:Automata™",
@@ -11944,8 +11943,8 @@
         43,
         62
       ],
-      "price": "R$ 79,99",
-      "priceUSD": 7999
+      "price": "R$ 7,99",
+      "priceUSD": 799
     },
     "526870": {
       "name": "Satisfactory",
@@ -12015,8 +12014,8 @@
         44,
         62
       ],
-      "price": "R$ 37,99",
-      "priceUSD": 3799
+      "price": "R$ 5,69",
+      "priceUSD": 569
     },
     "529180": {
       "name": "Dark and Light",
@@ -12123,8 +12122,8 @@
         57,
         62
       ],
-      "price": "R$ 88,99",
-      "priceUSD": 8899
+      "price": "R$ 8,89",
+      "priceUSD": 889
     },
     "552520": {
       "name": "Far Cry 5",
@@ -12246,8 +12245,8 @@
         18,
         62
       ],
-      "price": "R$ 73,99",
-      "priceUSD": 7399
+      "price": "R$ 36,99",
+      "priceUSD": 3699
     },
     "578080": {
       "name": "PUBG: BATTLEGROUNDS",
@@ -12376,8 +12375,8 @@
         35,
         18
       ],
-      "price": "R$ 17,46",
-      "priceUSD": 1746
+      "price": "R$ 5,23",
+      "priceUSD": 523
     },
     "585420": {
       "name": "Trailmakers",
@@ -12407,8 +12406,8 @@
         43,
         62
       ],
-      "price": "R$ 14,24",
-      "priceUSD": 1424
+      "price": "R$ 9,49",
+      "priceUSD": 949
     },
     "587000": {
       "name": "First Strike",
@@ -12428,8 +12427,8 @@
         29,
         62
       ],
-      "price": "R$ 23,99",
-      "priceUSD": 2399
+      "price": "R$ 8,39",
+      "priceUSD": 839
     },
     "587520": {
       "name": "Dungeons of Sundaria",
@@ -12452,8 +12451,8 @@
         44,
         62
       ],
-      "price": "R$ 32,99",
-      "priceUSD": 3299
+      "price": "R$ 6,59",
+      "priceUSD": 659
     },
     "588430": {
       "name": "Fallout Shelter",
@@ -12517,8 +12516,8 @@
         25,
         62
       ],
-      "price": "R$ 10,49",
-      "priceUSD": 1049
+      "price": "R$ 3,14",
+      "priceUSD": 314
     },
     "593600": {
       "name": "PixARK",
@@ -12540,8 +12539,8 @@
         18,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 14,99",
+      "priceUSD": 1499
     },
     "599140": {
       "name": "Graveyard Keeper",
@@ -12563,8 +12562,8 @@
         43,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 14,99",
+      "priceUSD": 1499
     },
     "601150": {
       "name": "Devil May Cry 5",
@@ -12587,8 +12586,8 @@
         61,
         62
       ],
-      "price": "R$ 129,00",
-      "priceUSD": 12900
+      "price": "R$ 32,25",
+      "priceUSD": 3225
     },
     "601510": {
       "name": "Yu-Gi-Oh! Duel Links",
@@ -12650,8 +12649,8 @@
         44,
         62
       ],
-      "price": "R$ 22,49",
-      "priceUSD": 2249
+      "price": "R$ 16,86",
+      "priceUSD": 1686
     },
     "606150": {
       "name": "Moonlighter",
@@ -12690,8 +12689,8 @@
         36,
         22
       ],
-      "price": "R$ 49,90",
-      "priceUSD": 4990
+      "price": "R$ 34,93",
+      "priceUSD": 3493
     },
     "619820": {
       "name": "Heroes of Hammerwatch II",
@@ -12712,8 +12711,8 @@
         23,
         62
       ],
-      "price": "R$ 18,74",
-      "priceUSD": 1874
+      "price": "R$ 15,49",
+      "priceUSD": 1549
     },
     "623990": {
       "name": "Tom Clancy's Rainbow Six Siege - Test Server",
@@ -12738,8 +12737,8 @@
       "categories": [
         62
       ],
-      "price": "R$ 16,99",
-      "priceUSD": 1699
+      "price": "R$ 13,59",
+      "priceUSD": 1359
     },
     "632360": {
       "name": "Risk of Rain 2",
@@ -12771,8 +12770,8 @@
         43,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 19,79",
+      "priceUSD": 1979
     },
     "632470": {
       "name": "Disco Elysium",
@@ -12796,8 +12795,8 @@
         42,
         62
       ],
-      "price": "R$ 119,99",
-      "priceUSD": 11999
+      "price": "R$ 11,99",
+      "priceUSD": 1199
     },
     "635850": {
       "name": "Sentience: The Android's Tale",
@@ -12860,8 +12859,8 @@
         23,
         62
       ],
-      "price": "R$ 19,99",
-      "priceUSD": 1999
+      "price": "R$ 9,99",
+      "priceUSD": 999
     },
     "644570": {
       "name": "Material Girl",
@@ -12900,8 +12899,8 @@
         17,
         62
       ],
-      "price": "R$ 4,19",
-      "priceUSD": 419
+      "price": "R$ 3,59",
+      "priceUSD": 359
     },
     "646910": {
       "name": "The Crew 2",
@@ -12927,8 +12926,8 @@
         41,
         42
       ],
-      "price": "R$ 149,99",
-      "priceUSD": 14999
+      "price": "R$ 44,99",
+      "priceUSD": 4499
     },
     "654310": {
       "name": "For Honor - Public Test",
@@ -12962,8 +12961,8 @@
         15,
         62
       ],
-      "price": "R$ 10,49",
-      "priceUSD": 1049
+      "price": "R$ 5,24",
+      "priceUSD": 524
     },
     "667530": {
       "name": "Drunken Wrestlers 2",
@@ -13042,8 +13041,8 @@
         44,
         62
       ],
-      "price": "R$ 15,00",
-      "priceUSD": 1500
+      "price": "R$ 6,00",
+      "priceUSD": 600
     },
     "677340": {
       "name": "The Colonists",
@@ -13068,8 +13067,8 @@
         17,
         62
       ],
-      "price": "R$ 47,49",
-      "priceUSD": 4749
+      "price": "R$ 11,87",
+      "priceUSD": 1187
     },
     "678960": {
       "name": "CODE VEIN",
@@ -13091,8 +13090,8 @@
         23,
         62
       ],
-      "price": "R$ 19,99",
-      "priceUSD": 1999
+      "price": "R$ 14,99",
+      "priceUSD": 1499
     },
     "683320": {
       "name": "GRIS",
@@ -13262,8 +13261,8 @@
         23,
         62
       ],
-      "price": "R$ 46,99",
-      "priceUSD": 4699
+      "price": "R$ 37,59",
+      "priceUSD": 3759
     },
     "728880": {
       "name": "Overcooked! 2",
@@ -13294,8 +13293,8 @@
         44,
         62
       ],
-      "price": "R$ 59,90",
-      "priceUSD": 5990
+      "price": "R$ 14,97",
+      "priceUSD": 1497
     },
     "729720": {
       "name": "Zomborg",
@@ -13374,8 +13373,8 @@
         42,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 41,99",
+      "priceUSD": 4199
     },
     "740240": {
       "name": "Snake Eyes Dungeon",
@@ -13431,8 +13430,8 @@
         43,
         62
       ],
-      "price": "R$ 37,99",
-      "priceUSD": 3799
+      "price": "R$ 11,39",
+      "priceUSD": 1139
     },
     "752590": {
       "name": "A Plague Tale: Innocence",
@@ -13549,8 +13548,8 @@
         44,
         62
       ],
-      "price": "R$ 104,90",
-      "priceUSD": 10490
+      "price": "R$ 20,98",
+      "priceUSD": 2098
     },
     "794260": {
       "name": "Outward",
@@ -13576,8 +13575,8 @@
         44,
         62
       ],
-      "price": "R$ 199,00",
-      "priceUSD": 19900
+      "price": "R$ 9,95",
+      "priceUSD": 995
     },
     "813820": {
       "name": "Realm Royale Reforged",
@@ -13615,8 +13614,8 @@
         43,
         62
       ],
-      "price": "R$ 274,00",
-      "priceUSD": 27400
+      "price": "R$ 137,00",
+      "priceUSD": 13700
     },
     "814680": {
       "name": "Unbound: Worlds Apart",
@@ -13634,8 +13633,8 @@
         43,
         62
       ],
-      "price": "R$ 37,99",
-      "priceUSD": 3799
+      "price": "R$ 5,69",
+      "priceUSD": 569
     },
     "815370": {
       "name": "Green Hell",
@@ -13664,8 +13663,8 @@
         42,
         62
       ],
-      "price": "R$ 47,49",
-      "priceUSD": 4749
+      "price": "R$ 4,74",
+      "priceUSD": 474
     },
     "829280": {
       "name": "Kaze and the Wild Masks",
@@ -13864,8 +13863,8 @@
         42,
         62
       ],
-      "price": "R$ 89,99",
-      "priceUSD": 8999
+      "price": "R$ 71,99",
+      "priceUSD": 7199
     },
     "897450": {
       "name": "The Survivalists",
@@ -13886,8 +13885,8 @@
         23,
         62
       ],
-      "price": "R$ 133,90",
-      "priceUSD": 13390
+      "price": "R$ 13,39",
+      "priceUSD": 1339
     },
     "899440": {
       "name": "GOD EATER 3",
@@ -13955,13 +13954,13 @@
         28,
         62
       ],
-      "price": "R$ 19,99",
-      "priceUSD": 1999
+      "price": "R$ 5,99",
+      "priceUSD": 599
     },
     "960090": {
       "name": "Bloons TD 6",
       "appid": 960090,
-      "totalHours": 433.34999999999997,
+      "totalHours": 433.3833333333333,
       "owners": [
         "Lírio",
         "Dudu"
@@ -13978,8 +13977,8 @@
         42,
         62
       ],
-      "price": "R$ 27,89",
-      "priceUSD": 2789
+      "price": "R$ 9,76",
+      "priceUSD": 976
     },
     "960690": {
       "name": "One Step From Eden",
@@ -14010,8 +14009,8 @@
         44,
         62
       ],
-      "price": "R$ 37,99",
-      "priceUSD": 3799
+      "price": "R$ 15,19",
+      "priceUSD": 1519
     },
     "960910": {
       "name": "Heavy Rain",
@@ -14044,8 +14043,8 @@
         42,
         62
       ],
-      "price": "R$ 12,39",
-      "priceUSD": 1239
+      "price": "R$ 9,29",
+      "priceUSD": 929
     },
     "978520": {
       "name": "Legend of Keepers",
@@ -14094,8 +14093,8 @@
         2,
         62
       ],
-      "price": "R$ 20,49",
-      "priceUSD": 2049
+      "price": "R$ 10,24",
+      "priceUSD": 1024
     },
     "990080": {
       "name": "Hogwarts Legacy",
@@ -14126,8 +14125,8 @@
         61,
         62
       ],
-      "price": "R$ 249,99",
-      "priceUSD": 24999
+      "price": "R$ 24,99",
+      "priceUSD": 2499
     },
     "990630": {
       "name": "The Last Campfire",
@@ -14150,8 +14149,8 @@
       ],
       "img": "https://cdn.cloudflare.steamstatic.com/steam/apps/993090/capsule_sm_120.jpg",
       "categories": [],
-      "price": "R$ 16,99",
-      "priceUSD": 1699
+      "price": "R$ 14,44",
+      "priceUSD": 1444
     },
     "1016920": {
       "name": "Unrailed!",
@@ -14187,8 +14186,8 @@
         44,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 8,99",
+      "priceUSD": 899
     },
     "1017180": {
       "name": "The Long Drive",
@@ -14203,8 +14202,8 @@
         44,
         62
       ],
-      "price": "R$ 49,99",
-      "priceUSD": 4999
+      "price": "R$ 12,49",
+      "priceUSD": 1249
     },
     "1025440": {
       "name": "Fantasy General II",
@@ -14245,8 +14244,8 @@
         43,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 44,99",
+      "priceUSD": 4499
     },
     "1035110": {
       "name": "Moonrise Fall",
@@ -14422,8 +14421,8 @@
         25,
         62
       ],
-      "price": "R$ 3,49",
-      "priceUSD": 349
+      "price": "R$ 1,74",
+      "priceUSD": 174
     },
     "1070580": {
       "name": "Drift86",
@@ -14503,8 +14502,8 @@
         44,
         62
       ],
-      "price": "R$ 199,99",
-      "priceUSD": 19999
+      "price": "R$ 129,99",
+      "priceUSD": 12999
     },
     "1087760": {
       "name": "The Gunk",
@@ -14548,8 +14547,8 @@
         61,
         62
       ],
-      "price": "R$ 199,90",
-      "priceUSD": 19990
+      "price": "R$ 59,97",
+      "priceUSD": 5997
     },
     "1094710": {
       "name": "Royal Crown",
@@ -14659,8 +14658,8 @@
         43,
         62
       ],
-      "price": "R$ 73,99",
-      "priceUSD": 7399
+      "price": "R$ 18,49",
+      "priceUSD": 1849
     },
     "1147560": {
       "name": "Skul: The Hero Slayer",
@@ -14679,8 +14678,8 @@
         43,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 29,99",
+      "priceUSD": 2999
     },
     "1150690": {
       "name": "OMORI",
@@ -14698,8 +14697,8 @@
         42,
         62
       ],
-      "price": "R$ 37,99",
-      "priceUSD": 3799
+      "price": "R$ 26,59",
+      "priceUSD": 2659
     },
     "1171690": {
       "name": "Wayfinder",
@@ -14725,8 +14724,8 @@
         43,
         62
       ],
-      "price": "R$ 54,99",
-      "priceUSD": 5499
+      "price": "R$ 4,94",
+      "priceUSD": 494
     },
     "1172380": {
       "name": "STAR WARS Jedi: Fallen Order™ ",
@@ -14751,8 +14750,8 @@
         43,
         61
       ],
-      "price": "R$ 199,00",
-      "priceUSD": 19900
+      "price": "R$ 39,80",
+      "priceUSD": 3980
     },
     "1172450": {
       "name": "Carto",
@@ -14771,8 +14770,8 @@
         23,
         62
       ],
-      "price": "R$ 37,99",
-      "priceUSD": 3799
+      "price": "R$ 11,39",
+      "priceUSD": 1139
     },
     "1172470": {
       "name": "Apex Legends",
@@ -14827,8 +14826,8 @@
         42,
         62
       ],
-      "price": "R$ 109,99",
-      "priceUSD": 10999
+      "price": "R$ 27,49",
+      "priceUSD": 2749
     },
     "1174180": {
       "name": "Red Dead Redemption 2",
@@ -14852,8 +14851,8 @@
         41,
         42
       ],
-      "price": "R$ 299,90",
-      "priceUSD": 29990
+      "price": "R$ 74,97",
+      "priceUSD": 7497
     },
     "1180660": {
       "name": "Tell Me Why",
@@ -14984,8 +14983,8 @@
         23,
         62
       ],
-      "price": "R$ 119,99",
-      "priceUSD": 11999
+      "price": "R$ 95,99",
+      "priceUSD": 9599
     },
     "1218210": {
       "name": "Coromon",
@@ -15006,8 +15005,8 @@
         18,
         62
       ],
-      "price": "R$ 57,99",
-      "priceUSD": 5799
+      "price": "R$ 17,39",
+      "priceUSD": 1739
     },
     "1222670": {
       "name": "The Sims™ 4",
@@ -15061,8 +15060,8 @@
         23,
         62
       ],
-      "price": "R$ 74,99",
-      "priceUSD": 7499
+      "price": "R$ 56,24",
+      "priceUSD": 5624
     },
     "1233410": {
       "name": "MicroWorks",
@@ -15115,8 +15114,8 @@
         42,
         43
       ],
-      "price": "R$ 89,00",
-      "priceUSD": 8900
+      "price": "R$ 13,35",
+      "priceUSD": 1335
     },
     "1238810": {
       "name": "Battlefield™ V",
@@ -15136,8 +15135,8 @@
         29,
         61
       ],
-      "price": "R$ 229,00",
-      "priceUSD": 22900
+      "price": "R$ 11,45",
+      "priceUSD": 1145
     },
     "1238840": {
       "name": "Battlefield™ 1",
@@ -15169,8 +15168,8 @@
         29,
         61
       ],
-      "price": "R$ 199,00",
-      "priceUSD": 19900
+      "price": "R$ 9,95",
+      "priceUSD": 995
     },
     "1245620": {
       "name": "ELDEN RING",
@@ -15200,8 +15199,8 @@
         23,
         62
       ],
-      "price": "R$ 274,50",
-      "priceUSD": 27450
+      "price": "R$ 178,42",
+      "priceUSD": 17842
     },
     "1254120": {
       "name": "Bless Unleashed",
@@ -15277,8 +15276,8 @@
         23,
         62
       ],
-      "price": "R$ 79,99",
-      "priceUSD": 7999
+      "price": "R$ 9,59",
+      "priceUSD": 959
     },
     "1283700": {
       "name": "SUPERVIVE",
@@ -15488,8 +15487,8 @@
         18,
         62
       ],
-      "price": "R$ 3,49",
-      "priceUSD": 349
+      "price": "R$ 1,74",
+      "priceUSD": 174
     },
     "1407200": {
       "name": "World of Tanks",
@@ -15520,7 +15519,7 @@
     "1422450": {
       "name": "Deadlock",
       "appid": 1422450,
-      "totalHours": 39.55,
+      "totalHours": 41.983333333333334,
       "owners": [
         "Lírio",
         "Dudu",
@@ -15600,8 +15599,8 @@
         43,
         62
       ],
-      "price": "R$ 149,00",
-      "priceUSD": 14900
+      "price": "R$ 14,90",
+      "priceUSD": 1490
     },
     "1449850": {
       "name": "Yu-Gi-Oh!  Master Duel",
@@ -15641,8 +15640,8 @@
         23,
         62
       ],
-      "price": "R$ 16,99",
-      "priceUSD": 1699
+      "price": "R$ 8,49",
+      "priceUSD": 849
     },
     "1456200": {
       "name": "Initial Drift Online",
@@ -15664,8 +15663,8 @@
         25,
         62
       ],
-      "price": "R$ 16,99",
-      "priceUSD": 1699
+      "price": "R$ 6,79",
+      "priceUSD": 679
     },
     "1476970": {
       "name": "IdleOn - The Incremental MMO",
@@ -15777,8 +15776,8 @@
         24,
         62
       ],
-      "price": "R$ 10,89",
-      "priceUSD": 1089
+      "price": "R$ 7,62",
+      "priceUSD": 762
     },
     "1510580": {
       "name": "Toy Tinker Simulator",
@@ -15820,8 +15819,8 @@
         70,
         61
       ],
-      "price": "R$ 249,00",
-      "priceUSD": 24900
+      "price": "R$ 12,45",
+      "priceUSD": 1245
     },
     "1549250": {
       "name": "Undecember",
@@ -15965,8 +15964,8 @@
         23,
         62
       ],
-      "price": "R$ 101,99",
-      "priceUSD": 10199
+      "price": "R$ 40,79",
+      "priceUSD": 4079
     },
     "1621690": {
       "name": "Core Keeper",
@@ -15985,8 +15984,8 @@
         23,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 35,99",
+      "priceUSD": 3599
     },
     "1623730": {
       "name": "Palworld",
@@ -16158,8 +16157,8 @@
         44,
         62
       ],
-      "price": "R$ 74,99",
-      "priceUSD": 7499
+      "price": "R$ 22,49",
+      "priceUSD": 2249
     },
     "1677470": {
       "name": "GrandChase Classic",
@@ -16266,8 +16265,8 @@
         23,
         62
       ],
-      "price": "R$ 299,00",
-      "priceUSD": 29900
+      "price": "R$ 89,70",
+      "priceUSD": 8970
     },
     "1782210": {
       "name": "Crab Game",
@@ -16331,8 +16330,8 @@
         18,
         23
       ],
-      "price": "R$ 29,99",
-      "priceUSD": 2999
+      "price": "R$ 22,49",
+      "priceUSD": 2249
     },
     "1818750": {
       "name": "MultiVersus",
@@ -16442,8 +16441,8 @@
         69,
         62
       ],
-      "price": "R$ 79,99",
-      "priceUSD": 7999
+      "price": "R$ 53,59",
+      "priceUSD": 5359
     },
     "1919460": {
       "name": "Seraph's Last Stand",
@@ -16463,8 +16462,8 @@
         25,
         62
       ],
-      "price": "R$ 3,15",
-      "priceUSD": 315
+      "price": "R$ 2,20",
+      "priceUSD": 220
     },
     "1922560": {
       "name": "Plants vs. Zombies™ Garden Warfare 2: Deluxe Edition",
@@ -16485,8 +16484,8 @@
         22,
         35
       ],
-      "price": "R$ 159,00",
-      "priceUSD": 15900
+      "price": "R$ 47,70",
+      "priceUSD": 4770
     },
     "1942280": {
       "name": "Brotato",
@@ -16511,8 +16510,8 @@
         44,
         62
       ],
-      "price": "R$ 16,99",
-      "priceUSD": 1699
+      "price": "R$ 10,19",
+      "priceUSD": 1019
     },
     "1966720": {
       "name": "Lethal Company",
@@ -16550,8 +16549,8 @@
         23,
         62
       ],
-      "price": "R$ 16,99",
-      "priceUSD": 1699
+      "price": "R$ 10,19",
+      "priceUSD": 1019
     },
     "1974050": {
       "name": "Torchlight: Infinite",
@@ -16725,8 +16724,8 @@
         23,
         62
       ],
-      "price": "R$ 32,99",
-      "priceUSD": 3299
+      "price": "R$ 23,09",
+      "priceUSD": 2309
     },
     "2141910": {
       "name": "Magic: The Gathering Arena",
@@ -16797,8 +16796,8 @@
         47,
         62
       ],
-      "price": "R$ 16,99",
-      "priceUSD": 1699
+      "price": "R$ 11,89",
+      "priceUSD": 1189
     },
     "2218460": {
       "name": "Bunny Guys!",
@@ -16879,8 +16878,8 @@
         18,
         61
       ],
-      "price": "R$ 179,00",
-      "priceUSD": 17900
+      "price": "R$ 35,80",
+      "priceUSD": 3580
     },
     "2246340": {
       "name": "Monster Hunter Wilds",
@@ -17034,8 +17033,8 @@
         18,
         61
       ],
-      "price": "R$ 249,99",
-      "priceUSD": 24999
+      "price": "R$ 62,49",
+      "priceUSD": 6249
     },
     "2379350": {
       "name": "Scramble Knights Online",
@@ -17097,8 +17096,8 @@
         25,
         62
       ],
-      "price": "R$ 27,99",
-      "priceUSD": 2799
+      "price": "R$ 18,19",
+      "priceUSD": 1819
     },
     "2448970": {
       "name": "Dungeonborne",
@@ -17158,8 +17157,8 @@
         29,
         62
       ],
-      "price": "R$ 6,59",
-      "priceUSD": 659
+      "price": "R$ 5,93",
+      "priceUSD": 593
     },
     "2524890": {
       "name": "Pixel Gun 3D: PC Edition",
@@ -17216,8 +17215,8 @@
         23,
         62
       ],
-      "price": "R$ 25,49",
-      "priceUSD": 2549
+      "price": "R$ 24,39",
+      "priceUSD": 2439
     },
     "2617700": {
       "name": "Tinkerlands",
@@ -17241,8 +17240,8 @@
         23,
         62
       ],
-      "price": "R$ 24,99",
-      "priceUSD": 2499
+      "price": "R$ 16,24",
+      "priceUSD": 1624
     },
     "2670630": {
       "name": "Supermarket Simulator",
@@ -17262,8 +17261,8 @@
         23,
         62
       ],
-      "price": "R$ 59,99",
-      "priceUSD": 5999
+      "price": "R$ 35,99",
+      "priceUSD": 3599
     },
     "2694490": {
       "name": "Path of Exile 2",
@@ -17331,8 +17330,8 @@
         23,
         62
       ],
-      "price": "R$ 29,99",
-      "priceUSD": 2999
+      "price": "R$ 22,49",
+      "priceUSD": 2249
     },
     "2707930": {
       "name": "Palia",
@@ -17444,8 +17443,8 @@
         23,
         62
       ],
-      "price": "R$ 39,99",
-      "priceUSD": 3999
+      "price": "R$ 17,99",
+      "priceUSD": 1799
     },
     "2792610": {
       "name": "Stickman Killing Zombie",
@@ -17528,8 +17527,8 @@
         23,
         62
       ],
-      "price": "R$ 23,99",
-      "priceUSD": 2399
+      "price": "R$ 14,87",
+      "priceUSD": 1487
     },
     "2950790": {
       "name": "IRON NEST: Heavy Turret Simulator",
@@ -17581,8 +17580,8 @@
         23,
         62
       ],
-      "price": "R$ 16,99",
-      "priceUSD": 1699
+      "price": "R$ 12,06",
+      "priceUSD": 1206
     },
     "3069810": {
       "name": "Rocket Rats",
@@ -17603,8 +17602,8 @@
         23,
         62
       ],
-      "price": "R$ 7,99",
-      "priceUSD": 799
+      "price": "R$ 1,99",
+      "priceUSD": 199
     },
     "3070070": {
       "name": "TCG Card Shop Simulator",
@@ -17628,8 +17627,8 @@
         23,
         62
       ],
-      "price": "R$ 67,99",
-      "priceUSD": 6799
+      "price": "R$ 57,79",
+      "priceUSD": 5779
     },
     "3142050": {
       "name": "Warborne Above Ashes",
@@ -17667,8 +17666,8 @@
         23,
         62
       ],
-      "price": "R$ 20,49",
-      "priceUSD": 2049
+      "price": "R$ 13,93",
+      "priceUSD": 1393
     },
     "3177970": {
       "name": "Bioweaver",
@@ -17691,8 +17690,8 @@
         23,
         62
       ],
-      "price": "R$ 17,49",
-      "priceUSD": 1749
+      "price": "R$ 7,87",
+      "priceUSD": 787
     },
     "3224770": {
       "name": "Umamusume: Pretty Derby",
@@ -17745,8 +17744,8 @@
         23,
         62
       ],
-      "price": "R$ 62,49",
-      "priceUSD": 6249
+      "price": "R$ 31,24",
+      "priceUSD": 3124
     },
     "3240220": {
       "name": "Grand Theft Auto V Enhanced",
@@ -17886,8 +17885,8 @@
         23,
         62
       ],
-      "price": "R$ 10,49",
-      "priceUSD": 1049
+      "price": "R$ 6,81",
+      "priceUSD": 681
     },
     "3474900": {
       "name": "AnimaEngine",
@@ -17949,8 +17948,8 @@
         58,
         62
       ],
-      "price": "R$ 23,99",
-      "priceUSD": 2399
+      "price": "R$ 14,87",
+      "priceUSD": 1487
     },
     "3557620": {
       "name": "Blue Archive",
@@ -18035,7 +18034,7 @@
     "3678970": {
       "name": "TBH: Task Bar Hero",
       "appid": 3678970,
-      "totalHours": 2088.2,
+      "totalHours": 2088.95,
       "owners": [
         "Lírio",
         "Nino"
@@ -18096,8 +18095,8 @@
         23,
         62
       ],
-      "price": "R$ 16,99",
-      "priceUSD": 1699
+      "price": "R$ 10,19",
+      "priceUSD": 1019
     },
     "3846120": {
       "name": "MineMogul",
@@ -18140,8 +18139,8 @@
         23,
         62
       ],
-      "price": "R$ 9,99",
-      "priceUSD": 999
+      "price": "R$ 4,49",
+      "priceUSD": 449
     },
     "3950020": {
       "name": "Duet Night Abyss",
@@ -18184,8 +18183,8 @@
         15,
         62
       ],
-      "price": "R$ 19,99",
-      "priceUSD": 1999
+      "price": "R$ 13,99",
+      "priceUSD": 1399
     },
     "3981100": {
       "name": "Leaf it Alone",
@@ -18213,8 +18212,8 @@
         25,
         62
       ],
-      "price": "R$ 20,49",
-      "priceUSD": 2049
+      "price": "R$ 16,39",
+      "priceUSD": 1639
     },
     "4025700": {
       "name": "Heartopia",
@@ -18281,8 +18280,8 @@
         15,
         62
       ],
-      "price": "R$ 14,00",
-      "priceUSD": 1400
+      "price": "R$ 8,40",
+      "priceUSD": 840
     },
     "4162040": {
       "name": "Zenless Zone Zero",
@@ -18331,8 +18330,8 @@
         23,
         62
       ],
-      "price": "R$ 23,49",
-      "priceUSD": 2349
+      "price": "R$ 18,79",
+      "priceUSD": 1879
     },
     "4241840": {
       "name": "Sporbs",
@@ -18389,8 +18388,8 @@
         23,
         62
       ],
-      "price": "R$ 74,99",
-      "priceUSD": 7499
+      "price": "R$ 59,99",
+      "priceUSD": 5999
     },
     "4572790": {
       "name": "Suika Game",
@@ -18442,8 +18441,8 @@
         70,
         62
       ],
-      "price": "R$ 19,99",
-      "priceUSD": 1999
+      "price": "R$ 11,99",
+      "priceUSD": 1199
     },
     "5152560": {
       "name": "Quadrillion Carrots",
@@ -18471,28 +18470,50 @@
         23,
         62
       ],
-      "price": "R$ 18,26",
-      "priceUSD": 1826
+      "price": "R$ 21,49",
+      "priceUSD": 2149
     }
   },
   "players": {
-    "Lírio": {
-      "steamid": "76561198158302059",
+    "Nino": {
+      "steamid": "76561198394798327",
       "communityvisibilitystate": 3,
       "profilestate": 1,
-      "personaname": "guitarhero",
+      "personaname": "Nino",
       "commentpermission": 1,
-      "profileurl": "https://steamcommunity.com/id/jitayingxiong/",
-      "avatar": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_full.jpg",
-      "avatarhash": "ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7",
-      "lastlogoff": 1797470607,
-      "personastate": 4,
-      "primaryclanid": "103582791461380450",
-      "timecreated": 1413045173,
+      "profileurl": "https://steamcommunity.com/profiles/76561198394798327/",
+      "avatar": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_full.jpg",
+      "avatarhash": "234b8ccbb1d4c5e910628a4593f6d5cf491b9efc",
+      "lastlogoff": 1797560664,
+      "personastate": 0,
+      "realname": "Carlos Henrique Moreira",
+      "primaryclanid": "103582791429521408",
+      "timecreated": 1496527778,
       "personastateflags": 0,
-      "loccountrycode": "TW"
+      "loccountrycode": "BR",
+      "locstatecode": "15",
+      "loccityid": 7726
+    },
+    "Kiri": {
+      "steamid": "76561199011715965",
+      "communityvisibilitystate": 3,
+      "profilestate": 1,
+      "personaname": "Kiri",
+      "profileurl": "https://steamcommunity.com/profiles/76561199011715965/",
+      "avatar": "https://avatars.steamstatic.com/4a2ee12a293182b7f826e94cb47ca51736db79c7.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/4a2ee12a293182b7f826e94cb47ca51736db79c7_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/4a2ee12a293182b7f826e94cb47ca51736db79c7_full.jpg",
+      "avatarhash": "4a2ee12a293182b7f826e94cb47ca51736db79c7",
+      "lastlogoff": 1794725035,
+      "personastate": 0,
+      "realname": "Mu De Áries",
+      "primaryclanid": "103582791429521408",
+      "timecreated": 1576600351,
+      "personastateflags": 0,
+      "loccountrycode": "BR",
+      "locstatecode": "27"
     },
     "Bambo": {
       "steamid": "76561199148095723",
@@ -18511,21 +18532,22 @@
       "timecreated": 1614905012,
       "personastateflags": 0
     },
-    "Kiri": {
-      "steamid": "76561199011715965",
+    "Dudu": {
+      "steamid": "76561198833523657",
       "communityvisibilitystate": 3,
       "profilestate": 1,
-      "personaname": "Kiri",
-      "profileurl": "https://steamcommunity.com/profiles/76561199011715965/",
-      "avatar": "https://avatars.steamstatic.com/4a2ee12a293182b7f826e94cb47ca51736db79c7.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/4a2ee12a293182b7f826e94cb47ca51736db79c7_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/4a2ee12a293182b7f826e94cb47ca51736db79c7_full.jpg",
-      "avatarhash": "4a2ee12a293182b7f826e94cb47ca51736db79c7",
-      "lastlogoff": 1794725035,
+      "personaname": "Anatoli",
+      "commentpermission": 1,
+      "profileurl": "https://steamcommunity.com/id/somdemotosserra/",
+      "avatar": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209_full.jpg",
+      "avatarhash": "99a251d72d4d64c8bfb690e2f5a6f3cac20cd209",
+      "lastlogoff": 1797569326,
       "personastate": 0,
-      "realname": "Mu De Áries",
+      "realname": "Eduardo Peralta",
       "primaryclanid": "103582791429521408",
-      "timecreated": 1576600351,
+      "timecreated": 1525126593,
       "personastateflags": 0,
       "loccountrycode": "BR",
       "locstatecode": "27"
@@ -18548,46 +18570,23 @@
       "personastateflags": 0,
       "loccountrycode": "BR"
     },
-    "Dudu": {
-      "steamid": "76561198833523657",
+    "Lírio": {
+      "steamid": "76561198158302059",
       "communityvisibilitystate": 3,
       "profilestate": 1,
-      "personaname": "Anatoli",
+      "personaname": "guitarhero",
       "commentpermission": 1,
-      "profileurl": "https://steamcommunity.com/id/somdemotosserra/",
-      "avatar": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/99a251d72d4d64c8bfb690e2f5a6f3cac20cd209_full.jpg",
-      "avatarhash": "99a251d72d4d64c8bfb690e2f5a6f3cac20cd209",
-      "lastlogoff": 1797394653,
-      "personastate": 0,
-      "realname": "Eduardo Peralta",
-      "primaryclanid": "103582791429521408",
-      "timecreated": 1525126593,
+      "profileurl": "https://steamcommunity.com/id/jitayingxiong/",
+      "avatar": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7.jpg",
+      "avatarmedium": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_medium.jpg",
+      "avatarfull": "https://avatars.steamstatic.com/ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7_full.jpg",
+      "avatarhash": "ae6d7fc8ebeac5a00b3ce189fb42e5231dadf3c7",
+      "lastlogoff": 1797524150,
+      "personastate": 4,
+      "primaryclanid": "103582791461380450",
+      "timecreated": 1413045173,
       "personastateflags": 0,
-      "loccountrycode": "BR",
-      "locstatecode": "27"
-    },
-    "Nino": {
-      "steamid": "76561198394798327",
-      "communityvisibilitystate": 3,
-      "profilestate": 1,
-      "personaname": "Nino",
-      "commentpermission": 1,
-      "profileurl": "https://steamcommunity.com/profiles/76561198394798327/",
-      "avatar": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc.jpg",
-      "avatarmedium": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_medium.jpg",
-      "avatarfull": "https://avatars.steamstatic.com/234b8ccbb1d4c5e910628a4593f6d5cf491b9efc_full.jpg",
-      "avatarhash": "234b8ccbb1d4c5e910628a4593f6d5cf491b9efc",
-      "lastlogoff": 1797463833,
-      "personastate": 0,
-      "realname": "Carlos Henrique Moreira",
-      "primaryclanid": "103582791429521408",
-      "timecreated": 1496527778,
-      "personastateflags": 0,
-      "loccountrycode": "BR",
-      "locstatecode": "15",
-      "loccityid": 7726
+      "loccountrycode": "TW"
     }
   }
 }
